@@ -1,88 +1,11 @@
-{
- "version": 1,
- "date": "2026-11-29",
- "generatedAt": "2026-11-28T23:20:51Z",
- "summary": "九合一選舉國民黨11席、民進黨10席縣市長，核電公投初步通過；台積電ADR與費半週五大漲；OPEC+今天開會訂明年產量。",
- "items": [
-  {
-   "title": "九合一選舉結果：國民黨11席、民進黨10席縣市長",
-   "fact": "11/28地方選舉開票，縣市長國民黨11席、民進黨10席、無黨籍1席（新竹市）；議員919席中國民黨344、民進黨309、民眾黨34。中選會預定12/2審定公告。",
-   "source": "聯合新聞網",
-   "url": "https://udn.com/vote2026/story/124652/9908571",
-   "theme": "tw",
-   "publishedAt": "2026-11-29T02:00:53+08:00"
-  },
-  {
-   "title": "民進黨收復台中等縣市，六都藍綠各拿三席",
-   "fact": "民進黨縣市長席次由2022年的5席增至10席，取得台中、新竹縣、彰化縣、嘉義市、宜蘭縣，失去澎湖縣；國民黨守住台北、新北、桃園。",
-   "source": "公視新聞",
-   "url": "https://news.pts.org.tw/article/837805",
-   "theme": "tw",
-   "publishedAt": "2026-11-28T19:30:00+08:00"
-  },
-  {
-   "title": "核電公投初步結果通過門檻",
-   "fact": "截至11/28晚間，同意約504萬票，超過需達的約500萬票門檻，不同意約317萬票；仍待中選會確認，通過不代表核電廠可立即重啟。",
-   "source": "Focus Taiwan（中央社）",
-   "url": "https://focustaiwan.tw/politics/202611280030",
-   "theme": "energy",
-   "publishedAt": "2026-11-28T22:29:00+08:00"
-  },
-  {
-   "title": "台積電ADR週五上漲3.21%",
-   "fact": "台積電ADR 11/27收353.34美元、漲11美元（3.21%），依匯率32.935換算約合台股2,327.45元；文章未說明上漲原因。",
-   "source": "中央社（Yahoo股市）",
-   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr27%E6%97%A5%E4%B8%8A%E6%BC%B211-00%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%853-21-%E6%8A%98%E5%8F%B0%E8%82%A12327-45%E5%85%83-224108785.html",
-   "theme": "company",
-   "publishedAt": null
-  },
-  {
-   "title": "費城半導體指數週五大漲4.69%",
-   "fact": "11/27美股半日交易，費城半導體指數漲4.69%、科技類股漲2.80%，輝達漲0.80%；文中稱AI與晶片股在連三週賣壓後反彈。",
-   "source": "Swingfolio",
-   "url": "https://swingfolio.com/daily/us/2026-11-27/afternoon",
-   "theme": "demand",
-   "publishedAt": "2026-11-27T21:34:46Z"
-  },
-  {
-   "title": "美國10年期公債殖利率升至4.94%",
-   "fact": "美聯社收盤報導：10年期美債殖利率由4.85%升至4.94%；S&P 500當日漲1.6%收7,297.49點。殖利率上升原因未說明。",
-   "source": "AP（Pittsburgh Post-Gazette）",
-   "url": "https://www.post-gazette.com/business/personal-finance/stock-markets-today-november-27-2026-2KMWD23HNN7BAM2FQEDY3KOQKU/",
-   "theme": "rates",
-   "publishedAt": "2026-11-27T17:27:47Z"
-  },
-  {
-   "title": "中國、日本等抗議美國新一輪關稅計畫",
-   "fact": "美國對14個經濟體的301調查後宣布調高關稅，可能明年初生效；中國稅率20%，若被認定配合不足可能加倍至40%。中、日等國反駁產能過剩指控。",
-   "source": "AP（Chattanooga Times Free Press）",
-   "url": "https://www.timesfreepress.com/news/2026/nov/27/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans/",
-   "theme": "trade",
-   "publishedAt": "2026-11-27T09:00:00-05:00"
-  },
-  {
-   "title": "OPEC+今日開會訂2027年產量框架",
-   "fact": "OPEC+部長11/29開會；報導引述消息稱原則上維持2027年第一季產量目標，但尚非正式決定。布蘭特1月合約週五收95.44美元，當週漲3.1%。",
-   "source": "FinanceFeeds",
-   "url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/",
-   "theme": "energy",
-   "publishedAt": "2026-11-28T16:15:45+03:00"
-  },
-  {
-   "title": "荷莫茲海峽周邊美伊互相攻擊油輪",
-   "fact": "報導稱美軍中央司令部11/27表示癱瘓一艘被指闖封鎖的油輪；伊朗11/28稱又有兩艘油輪在海峽附近遭擊中。雙方說法均未經獨立證實。",
-   "source": "The American Conservative",
-   "url": "https://www.theamericanconservative.com/iran-war-day-274-u-s-iran-trade-tanker-strikes/",
-   "theme": "geo",
-   "publishedAt": "2026-11-28T16:42:01Z"
-  },
-  {
-   "title": "評論文章檢視輝達對雲端業者的大額承諾",
-   "fact": "Fortune評論提到黃仁勳11/23回任；輝達揭露對專業雲端業者最多320億美元承諾，及俄亥俄園區最多1,050億美元擔保。屬評論，非公司新公告。",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/11/28/jensen-huang-nvidia-circular-financing-ai-boom-who-keeps-gains",
-   "theme": "company",
-   "publishedAt": "2026-11-28T12:00:00Z"
-  }
- ]
-}
+{"version":1,"date":"2026-11-30","generatedAt":"2026-11-29T23:40:00Z","summary":"台灣九合一選舉與「廢除非核家園」公投結果出爐、外資11月賣超台股創紀錄，美國聯準會進入靜默期且市場預期12月升息。","items":[
+{"title":"「廢除非核家園」公投通過，同意票約743萬","fact":"11月28日公投同意票7,434,677票（61.99%），占投票權人37.17%，超過四分之一門檻而通過；投票率62.79%。","source":"中央社","url":"https://www.cna.com.tw/news/aipl/202611290009.aspx","theme":"tw","publishedAt":"2026-11-29T00:30:00+08:00"},
+{"title":"九合一選舉：民進黨縣市長增至10席，國民黨11席","fact":"美國學者整理結果：民進黨新增台中、嘉義市、新竹縣、雲林、彰化、宜蘭，失去澎湖，由5席增至10席；國民黨守住台北、新北、桃園、基隆，由14席降至11席。","source":"Focus Taiwan（中央社英文）","url":"https://focustaiwan.tw/business/202611290009","theme":"tw","publishedAt":"2026-11-29T15:18:00+08:00"},
+{"title":"工商團體選後呼籲朝野合作，並提美方301關稅與電力供應","fact":"商總理事長Thomas Wu籲朝野選後合作；團體提到美方擬對台灣商品課最高15%的301關稅仍待美國法定程序，並呼籲穩定多元供電。","source":"Focus Taiwan（中央社英文）","url":"https://focustaiwan.tw/business/202611290013","theme":"trade","publishedAt":"2026-11-29T17:33:00+08:00"},
+{"title":"外資今年賣超台股近3.5兆元，11月連續大賣","fact":"加權指數11月27日收39,308.08點、漲156.27點；外資今年至11月27日累計賣超約3.5兆元，11月曾連10個交易日賣超逾5,000億元。","source":"聯合新聞網","url":"https://udn.com/news/story/7251/9908664","theme":"tw","publishedAt":"2026-11-29T08:50:00+08:00"},
+{"title":"選後外資看法分歧：AI資本支出放緩與已反映獲利下修","fact":"報導指外資11月以來賣超約1.12兆元創紀錄；美銀提醒AI資本支出放緩可能下修獲利，摩根大通則認為科技硬體股已反映25%～30%每股盈餘下修。","source":"工商時報","url":"https://www.ctee.com.tw/news/20261130700050-439901","theme":"tw","publishedAt":null},
+{"title":"聯準會進入會前靜默期，市場普遍預期12月升息1碼","fact":"靜默期為11月28日至12月10日；CME資料顯示交易員預期12月會議升息0.25個百分點。10月聯準會偏好的通膨指標年增3.8%、核心3.3%。","source":"The National","url":"https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/","theme":"rates","publishedAt":"2026-11-29T17:17:38Z"},
+{"title":"OPEC+主要成員國開會，未公布2027年產量目標","fact":"沙烏地、俄羅斯等7國11月29日視訊會議，聲明關注能源設施遭攻擊與航道中斷，但未揭露2027年產量計畫；布蘭特原油上週五收90.84美元。","source":"美聯社（AP，經WSLS轉載）","url":"https://www.wsls.com/business/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets/","theme":"energy","publishedAt":"2026-11-29T19:52:03Z"},
+{"title":"白宮經濟顧問：若證實晶片流入中國將收緊出口管制","fact":"國家經濟委員會主任哈塞特在CNN節目表示，若確認高階晶片流入中國，美方將收緊出口管制，但未證實已有轉運情事。","source":"Investing.com（Reuters稿）","url":"https://investing.com/news/company-news/us-to-tighten-chip-export-controls-if-china-diversion-confirmed-trump-aide-says-5054566","theme":"export","publishedAt":null},
+{"title":"輝達黃仁勳12月1日將與美國眾院委員會閉門會談","fact":"評論文章引述CNBC，黃仁勳預定12月1日與三個眾院委員會閉門談話，同日輝達在華府舉行GTC大會；此文屬預測性評論。","source":"The Motley Fool","url":"https://www.fool.com/investing/2026/11/29/prediction-dec-1-will-be-a-big-day-for-the-stock-market-for-2-reasons-related-to-nvidia/","theme":"company","publishedAt":"2026-11-29T10:45:02Z"}
+]}
