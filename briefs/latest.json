@@ -1,11 +1,104 @@
-{"version":1,"date":"2026-11-30","generatedAt":"2026-11-29T23:40:00Z","summary":"台灣九合一選舉與「廢除非核家園」公投結果出爐、外資11月賣超台股創紀錄，美國聯準會進入靜默期且市場預期12月升息。","items":[
-{"title":"「廢除非核家園」公投通過，同意票約743萬","fact":"11月28日公投同意票7,434,677票（61.99%），占投票權人37.17%，超過四分之一門檻而通過；投票率62.79%。","source":"中央社","url":"https://www.cna.com.tw/news/aipl/202611290009.aspx","theme":"tw","publishedAt":"2026-11-29T00:30:00+08:00"},
-{"title":"九合一選舉：民進黨縣市長增至10席，國民黨11席","fact":"美國學者整理結果：民進黨新增台中、嘉義市、新竹縣、雲林、彰化、宜蘭，失去澎湖，由5席增至10席；國民黨守住台北、新北、桃園、基隆，由14席降至11席。","source":"Focus Taiwan（中央社英文）","url":"https://focustaiwan.tw/business/202611290009","theme":"tw","publishedAt":"2026-11-29T15:18:00+08:00"},
-{"title":"工商團體選後呼籲朝野合作，並提美方301關稅與電力供應","fact":"商總理事長Thomas Wu籲朝野選後合作；團體提到美方擬對台灣商品課最高15%的301關稅仍待美國法定程序，並呼籲穩定多元供電。","source":"Focus Taiwan（中央社英文）","url":"https://focustaiwan.tw/business/202611290013","theme":"trade","publishedAt":"2026-11-29T17:33:00+08:00"},
-{"title":"外資今年賣超台股近3.5兆元，11月連續大賣","fact":"加權指數11月27日收39,308.08點、漲156.27點；外資今年至11月27日累計賣超約3.5兆元，11月曾連10個交易日賣超逾5,000億元。","source":"聯合新聞網","url":"https://udn.com/news/story/7251/9908664","theme":"tw","publishedAt":"2026-11-29T08:50:00+08:00"},
-{"title":"選後外資看法分歧：AI資本支出放緩與已反映獲利下修","fact":"報導指外資11月以來賣超約1.12兆元創紀錄；美銀提醒AI資本支出放緩可能下修獲利，摩根大通則認為科技硬體股已反映25%～30%每股盈餘下修。","source":"工商時報","url":"https://www.ctee.com.tw/news/20261130700050-439901","theme":"tw","publishedAt":null},
-{"title":"聯準會進入會前靜默期，市場普遍預期12月升息1碼","fact":"靜默期為11月28日至12月10日；CME資料顯示交易員預期12月會議升息0.25個百分點。10月聯準會偏好的通膨指標年增3.8%、核心3.3%。","source":"The National","url":"https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/","theme":"rates","publishedAt":"2026-11-29T17:17:38Z"},
-{"title":"OPEC+主要成員國開會，未公布2027年產量目標","fact":"沙烏地、俄羅斯等7國11月29日視訊會議，聲明關注能源設施遭攻擊與航道中斷，但未揭露2027年產量計畫；布蘭特原油上週五收90.84美元。","source":"美聯社（AP，經WSLS轉載）","url":"https://www.wsls.com/business/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets/","theme":"energy","publishedAt":"2026-11-29T19:52:03Z"},
-{"title":"白宮經濟顧問：若證實晶片流入中國將收緊出口管制","fact":"國家經濟委員會主任哈塞特在CNN節目表示，若確認高階晶片流入中國，美方將收緊出口管制，但未證實已有轉運情事。","source":"Investing.com（Reuters稿）","url":"https://investing.com/news/company-news/us-to-tighten-chip-export-controls-if-china-diversion-confirmed-trump-aide-says-5054566","theme":"export","publishedAt":null},
-{"title":"輝達黃仁勳12月1日將與美國眾院委員會閉門會談","fact":"評論文章引述CNBC，黃仁勳預定12月1日與三個眾院委員會閉門談話，同日輝達在華府舉行GTC大會；此文屬預測性評論。","source":"The Motley Fool","url":"https://www.fool.com/investing/2026/11/29/prediction-dec-1-will-be-a-big-day-for-the-stock-market-for-2-reasons-related-to-nvidia/","theme":"company","publishedAt":"2026-11-29T10:45:02Z"}
-]}
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "generatedAt": "2026-11-30T23:21:47Z",
+  "summary": "台股大漲1,811點重返4萬點、外資終結連10賣；美方擬依301條款對台灣等14個經濟體加徵最高15%關稅；市場預期聯準會12月9日升息。",
+  "items": [
+    {
+      "title": "台股大漲1,811點，收41,119點重返4萬點",
+      "fact": "11月30日加權指數收41,119.55點，漲1,811.47點、漲幅4.61%，成交值約9,956億元，上漲804家、下跌238家。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202611300104.aspx",
+      "theme": "tw",
+      "publishedAt": "2026-11-30T13:48:00+08:00"
+    },
+    {
+      "title": "外資終結連10賣，買超342.86億元；台積電獲外資回補",
+      "fact": "三大法人合計買超528.81億元，外資買超342.86億元，前三大買超皆為主動式ETF；外資買超台積電3,664張，終結連12賣。外資11月累計賣超約1.08兆元。",
+      "source": "中央社",
+      "url": "https://cna.com.tw/news/afe/202611300202.aspx",
+      "theme": "tw",
+      "publishedAt": "2026-11-30T17:21:00+08:00"
+    },
+    {
+      "title": "新台幣收32.946元小貶，11月累計貶約1.4%",
+      "fact": "新台幣11月30日收32.946元，貶1.1分；報導指午盤後外資轉匯出。11月累計貶4.68角，第四季以來貶1.094元。",
+      "source": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20261130004022-260410",
+      "theme": "fx",
+      "publishedAt": "2026-11-30T19:38:57+08:00"
+    },
+    {
+      "title": "美股月底反彈，那斯達克漲1.45%，但11月整月下跌",
+      "fact": "11月30日道瓊收50,823點漲0.1%、標普500收7,344點漲0.65%、那斯達克收24,479點漲1.45%；整個11月標普跌3.1%、那斯達克跌3.8%。",
+      "source": "Kiplinger",
+      "url": "https://kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today",
+      "theme": "demand",
+      "publishedAt": "2026-11-30T21:09:00Z"
+    },
+    {
+      "title": "記憶體與晶片股走強，軟體股下跌",
+      "fact": "美股11月30日記憶體股（美光、SK海力士、Seagate、Western Digital）與博通領漲晶片族群；Salesforce等軟體股走弱，報導指與Anthropic表示將以自家工具取代外部軟體有關。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+      "theme": "demand",
+      "publishedAt": "2026-11-30T21:28:00Z"
+    },
+    {
+      "title": "美10年債殖利率約4.92%，市場預期12月9日升息一碼",
+      "fact": "美10年期公債殖利率收約4.92%略降；報導指市場預期12月9日聯準會會議升息25個基點，週五將公布11月非農就業，預估約8萬人。",
+      "source": "Vista Partners",
+      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+      "theme": "rates",
+      "publishedAt": "2026-11-30T21:21:00Z"
+    },
+    {
+      "title": "美方擬對14個經濟體加徵關稅，台灣最高15%",
+      "fact": "美國貿易代表署依301條款認定14個經濟體製造業政策不合理，擬加徵關稅：越南最高35%、中國20%、台日韓最高15%；尚未定案、未公布實施日期。",
+      "source": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/trump-administration-proposes-fresh-tariffs-of-up-to-35-on-14-countries",
+      "theme": "trade",
+      "publishedAt": "2026-11-30T15:17:00Z"
+    },
+    {
+      "title": "輝達擴大出口管制與國安合規計畫",
+      "fact": "輝達宣布對非美國雲端業者要求使用可驗證GPU位置的工具，持續做出貨後實地查核，並新設直屬執行長的法遵長、資安長等職位。",
+      "source": "輝達新聞稿",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "theme": "export",
+      "publishedAt": null
+    },
+    {
+      "title": "報導：輝達考慮大幅調整董事會，黃仁勳本週赴國會",
+      "fact": "TechCrunch引述Semafor指輝達考慮擴大或更換董事，尚未啟動正式程序；黃仁勳預定週二出席眾院閉門會議、週四出席參院銀行委員會公開聽證。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis",
+      "theme": "company",
+      "publishedAt": "2026-11-30T20:59:00Z"
+    },
+    {
+      "title": "油價11月跌約兩成，OPEC+未就2027產量政策達共識",
+      "fact": "布蘭特與西德州原油11月料跌約20%，為6月以來首度月跌；OPEC+週日因伊拉克卡住產能評估，未能就關鍵議題達成共識。",
+      "source": "Reuters（Yahoo轉載）",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
+      "theme": "energy",
+      "publishedAt": "2026-11-30T04:19:00Z"
+    },
+    {
+      "title": "荷莫茲海峽船隻遭襲增加，葉門青年運動稱攻擊沙國設施",
+      "fact": "英國海事單位指過去7天荷莫茲事件由4起增至7起；伊朗擴大針對船隻名單，葉門青年運動稱攻擊沙烏地吉達港及東部兩處天然氣設施。",
+      "source": "Reuters（Yahoo轉載）",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
+      "theme": "geo",
+      "publishedAt": "2026-11-30T04:19:00Z"
+    },
+    {
+      "title": "台積電派團隊進駐26家供應商，提升產線自動化",
+      "fact": "台積電ESG電子報指駐廠輔導26家原物料供應商，完成297趟，供應商產線自動化比例由50%升至89%，明年將擴及15家支援新廠夥伴。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7240/9910828",
+      "theme": "supply",
+      "publishedAt": "2026-11-30T14:19:17+08:00"
+    }
+  ]
+}
