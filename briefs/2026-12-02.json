@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T23:21:02Z",
+  "summary": "美股晶片與AI股帶動反彈、那斯達克漲1.31%，川普稱考慮由政府入股輝達；荷莫茲海峽傳油輪觸雷、油價大漲；台股續漲420點收41,540點。",
+  "items": [
+    {
+      "title": "美股反彈：那斯達克漲1.31%，晶片與AI股領漲",
+      "fact": "12月1日S&P 500收7,404.20點漲0.81%、那斯達克收24,800.05點漲1.31%、道瓊收50,935.33點漲0.22%；戴爾因AI伺服器需求上漲。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+      "theme": "demand",
+      "publishedAt": null
+    },
+    {
+      "title": "川普稱考慮由美國政府入股輝達，輝達股價盤中最多漲5%",
+      "fact": "川普12月1日受訪表示曾考慮政府持股輝達，白宮官員稱此構想應認真看待；輝達股價盤中最多漲約5%。文中未見輝達回應。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/01/did-president-trump-just-give-another-reason-to-buy-nvidia-stock/",
+      "theme": "company",
+      "publishedAt": null
+    },
+    {
+      "title": "黃仁勳赴美國眾議院閉門作證，稱未知情出售受管制晶片轉往中國",
+      "fact": "黃仁勳12月1日在眾院外交委員會與中國特別委員會閉門作證，稱輝達未在知情下把受管制晶片賣給轉運中國的客戶，並將遵守出口管制；參院銀行委員會聽證會訂週四舉行。",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/saradorn/2026/12/01/jensen-huang-testifies-live-updates-ceo-says-he-didnt-give-alice-huang-sensitive-information/",
+      "theme": "export",
+      "publishedAt": "2026-12-01T17:41:00Z"
+    },
+    {
+      "title": "伊朗革命衛隊稱3艘油輪在荷莫茲海峽觸雷，油價大漲",
+      "fact": "伊朗革命衛隊宣稱3艘油輪通過荷莫茲海峽時觸雷，並警告美方護航無效；報導時布蘭特原油漲近4%至約93美元、WTI漲約2.6%。",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz",
+      "theme": "energy",
+      "publishedAt": "2026-12-01T16:58:00Z"
+    },
+    {
+      "title": "美國11月ISM製造業指數55.4優於預期，10月職缺升至約774萬",
+      "fact": "11月ISM製造業指數55.4、高於預期；10月職缺約774萬個，為2024年5月以來最高。市場已預期聯準會12月9日升息一碼，週五將公布就業報告。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+      "theme": "rates",
+      "publishedAt": null
+    },
+    {
+      "title": "美債10年殖利率報導稱升破5%，交易員押注聯準會升息",
+      "fact": "該報導稱12月1日美國10年期公債殖利率一度升至約5.06%，主因數據強於預期及聯準會官員偏鷹發言；另有報導記載殖利率小跌，數字有出入。",
+      "source": "Unbiased Headlines",
+      "url": "https://unbiasedheadlines.com/article/10-year-treasury-yield-back-above-5-tuesday-as-traders-bet-on-fed-rate-hike-dec",
+      "theme": "rates",
+      "publishedAt": null
+    },
+    {
+      "title": "Marvell單季營收31.6億美元創新高，但盤後股價下跌約5%",
+      "fact": "Marvell第3季營收31.6億美元、年增52%，資料中心營收年增75%；預估下季營收約39億美元。盤後股價跌約5%，公司未說明原因。",
+      "source": "The Motley Fool",
+      "url": "https://fool.com/investing/2026/12/01/why-marvell-stock-is-falling-after-a-record-quarter-and-is-the-stock-a-buy",
+      "theme": "company",
+      "publishedAt": null
+    },
+    {
+      "title": "台股續漲420點收41,540點，三大法人買超257億元",
+      "fact": "12月1日加權指數收41,540.04點、漲420.49點，成交值約1.01兆元；外資買超16.98億元、投信買超238.33億元、自營商買超1.99億元。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612010173.aspx",
+      "theme": "tw",
+      "publishedAt": "2026-12-01T15:08:00+08:00"
+    },
+    {
+      "title": "台積電ADR上漲3.54%",
+      "fact": "台積電ADR於12月1日（美國時間）上漲12.95美元、漲幅3.54%，標題折算台股約2,492.6元。",
+      "source": "Yahoo奇摩股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr1%E6%97%A5%E4%B8%8A%E6%BC%B212-95%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%853-54-%E6%8A%98%E5%8F%B0%E8%82%A12492-60%E5%85%83-220145468.html",
+      "theme": "company",
+      "publishedAt": null
+    },
+    {
+      "title": "新台幣小升0.3分，收32.943元",
+      "fact": "12月1日新台幣兌美元收32.943元，升值0.3分，成交量23.85億美元；原因未說明。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612010204.aspx",
+      "theme": "fx",
+      "publishedAt": "2026-12-01T16:06:00+08:00"
+    },
+    {
+      "title": "川普預定12月4日出席台積電亞利桑那新廠動土",
+      "fact": "報導稱川普將於12月4日出席台積電亞利桑那第五期擴建動土，董事長魏哲家等高層出席；黃仁勳、馬斯克是否出席僅為傳聞。",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/01/trump-to-attend-tsmc-new-plant-groundbreaking-ceremony-in-arizona-on-the-4th/",
+      "theme": "company",
+      "publishedAt": "2026-12-01T16:15:00+08:00"
+    },
+    {
+      "title": "金管會預告TISA租稅優惠修法，目標明年上路",
+      "fact": "金管會預告修法，個人投資儲蓄專戶每年最高2.4萬元可自綜合所得扣除，目標2027年1月1日上路，細節待子法訂定。",
+      "source": "中央廣播電臺",
+      "url": "https://www.rti.org.tw/news?uid=3&pid=1054956",
+      "theme": "tw",
+      "publishedAt": "2026-12-01T18:48:00+08:00"
+    }
+  ]
+}
