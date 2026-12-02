@@ -1,104 +1,128 @@
 {
   "version": 1,
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-01T23:21:02Z",
-  "summary": "美股晶片與AI股帶動反彈、那斯達克漲1.31%，川普稱考慮由政府入股輝達；荷莫茲海峽傳油輪觸雷、油價大漲；台股續漲420點收41,540點。",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T23:21:07Z",
+  "summary": "市場普遍預期聯準會12月9日升息、美債10年期殖利率約5.07%；黃仁勳承認部分晶片流入中國，費半跌2.59%、台積電ADR跌2.04%；台股前一日收跌288點。",
   "items": [
     {
-      "title": "美股反彈：那斯達克漲1.31%，晶片與AI股領漲",
-      "fact": "12月1日S&P 500收7,404.20點漲0.81%、那斯達克收24,800.05點漲1.31%、道瓊收50,935.33點漲0.22%；戴爾因AI伺服器需求上漲。",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+      "title": "台股開高走低收跌288點，盤中震盪逾1,700點",
+      "fact": "12月2日加權指數收41,252點、跌288點，盤中高低差約1,771點；外資賣超約2.67億元、中斷連2買，但買超台積電6,172張，調節記憶體與成熟製程股。",
+      "source": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6678321",
+      "theme": "tw",
+      "publishedAt": "2026-12-02T10:08:00Z"
+    },
+    {
+      "title": "新台幣貶4.8分，收32.991元",
+      "fact": "12月2日新台幣兌美元收32.991元、貶值4.8分，成交量18.8億美元；原文未說明原因。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612020211.aspx",
+      "theme": "fx",
+      "publishedAt": "2026-12-02T08:08:00Z"
+    },
+    {
+      "title": "美股漲跌互見：道瓊漲0.63%，那斯達克跌0.45%，輝達跌3%",
+      "fact": "12月2日道瓊收51,257.32點、S&P 500收7,401.26點跌0.04%、那斯達克收24,689.01點；輝達跌3%，醫療類股漲1.7%，成交量偏低。",
+      "source": "Reuters（Free Malaysia Today轉載）",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/wall-street-ends-mixed-as-nvidia-weighs-on-nasdaq",
       "theme": "demand",
       "publishedAt": null
     },
     {
-      "title": "川普稱考慮由美國政府入股輝達，輝達股價盤中最多漲5%",
-      "fact": "川普12月1日受訪表示曾考慮政府持股輝達，白宮官員稱此構想應認真看待；輝達股價盤中最多漲約5%。文中未見輝達回應。",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/01/did-president-trump-just-give-another-reason-to-buy-nvidia-stock/",
-      "theme": "company",
+      "title": "費城半導體指數跌2.59%，英特爾、美光走弱",
+      "fact": "12月2日費半收9,626.80點、跌2.59%；英特爾跌3.26%、美光跌1.65%、超微跌1.28%、博通跌0.44%。",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/1fa086a7-4a63-46b0-ac2a-86c4675900fa",
+      "theme": "demand",
       "publishedAt": null
     },
     {
-      "title": "黃仁勳赴美國眾議院閉門作證，稱未知情出售受管制晶片轉往中國",
-      "fact": "黃仁勳12月1日在眾院外交委員會與中國特別委員會閉門作證，稱輝達未在知情下把受管制晶片賣給轉運中國的客戶，並將遵守出口管制；參院銀行委員會聽證會訂週四舉行。",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/saradorn/2026/12/01/jensen-huang-testifies-live-updates-ceo-says-he-didnt-give-alice-huang-sensitive-information/",
+      "title": "台積電ADR跌2.04%，收370.61美元",
+      "fact": "12月2日台積電ADR收370.61美元、跌7.71美元；依5股換1單位與匯率32.991換算，約當台股每股2,445.36元。",
+      "source": "中央社（Yahoo股市轉載）",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr2%E6%97%A5%E4%B8%8B%E8%B7%8C7-71%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%852-04-%E6%8A%98%E5%8F%B0%E8%82%A12445-36%E5%85%83-215158618.html",
+      "theme": "company",
+      "publishedAt": "2026-12-02T21:51:58Z"
+    },
+    {
+      "title": "黃仁勳在眾議院閉門作證，承認部分輝達晶片流入中國",
+      "fact": "黃仁勳在眾議院兩個委員會閉門作證近12小時，宣誓承認部分輝達晶片被轉運到中國，與2025年說法不同；週四將出席參議院銀行委員會公開聽證。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
       "theme": "export",
-      "publishedAt": "2026-12-01T17:41:00Z"
+      "publishedAt": null
     },
     {
-      "title": "伊朗革命衛隊稱3艘油輪在荷莫茲海峽觸雷，油價大漲",
-      "fact": "伊朗革命衛隊宣稱3艘油輪通過荷莫茲海峽時觸雷，並警告美方護航無效；報導時布蘭特原油漲近4%至約93美元、WTI漲約2.6%。",
-      "source": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz",
+      "title": "Marvell上季營收年增52%，股價盤中一度跌約7%",
+      "fact": "Marvell公布第三季營收約31.6億美元、創新高，年增約52%，第四季財測約39億美元（±5%）；12月2日股價盤中一度跌約7%。",
+      "source": "Marvell新聞稿（Business Wire）",
+      "url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction",
+      "theme": "company",
+      "publishedAt": null
+    },
+    {
+      "title": "路透調查：93位經濟學家全數預期聯準會12月9日升息",
+      "fact": "11月30日至12月2日調查的93位經濟學家，全數預期聯準會12月9日升息到4.00%–4.25%；52位預期之後還會再升，理由包括通膨約為目標兩倍。",
+      "source": "Reuters（KFGO轉載）",
+      "url": "https://kfgo.com/2026/12/02/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll/",
+      "theme": "rates",
+      "publishedAt": null
+    },
+    {
+      "title": "美國公債殖利率走高，10年期約5.07%",
+      "fact": "12月2日美國2年期公債殖利率約4.86%、10年期約5.07%，各升約10個基點，美元走強；市場定價下週升息一碼。",
+      "source": "FinScans",
+      "url": "https://finscans.com/news/2026/12/02/us-dollar-rallies-as-2-year-and-10-year-treasury-yields",
+      "theme": "rates",
+      "publishedAt": null
+    },
+    {
+      "title": "ADP：美國11月民間就業增加7.6萬人，略低於預期",
+      "fact": "ADP報告11月民間新增7.6萬個就業，路透調查預期約8萬；10月數字由8.6萬下修為6.7萬。",
+      "source": "Reuters（WNCY轉載）",
+      "url": "https://wncy.com/2026/12/02/us-private-payrolls-increase-moderately-in-november-adp-says/",
+      "theme": "rates",
+      "publishedAt": null
+    },
+    {
+      "title": "伊朗稱荷莫茲海峽再有油輪觸雷起火，尚未獲獨立證實",
+      "fact": "伊朗海軍與革命衛隊稱荷莫茲海峽東段又有油輪觸雷起火，前一天稱有5艘觸雷；說法來自伊朗官方，原文指未獲外部證實。",
+      "source": "Reuters（gCaptain轉載）",
+      "url": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/",
+      "theme": "geo",
+      "publishedAt": null
+    },
+    {
+      "title": "布蘭特油價盤中站上每桶96美元",
+      "fact": "12月2日美東上午布蘭特原油約96.20美元、漲1.49%，WTI約87.96美元、漲1.79%；同時伊朗通報更多油輪觸雷。",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
       "theme": "energy",
-      "publishedAt": "2026-12-01T16:58:00Z"
+      "publishedAt": null
     },
     {
-      "title": "美國11月ISM製造業指數55.4優於預期，10月職缺升至約774萬",
-      "fact": "11月ISM製造業指數55.4、高於預期；10月職缺約774萬個，為2024年5月以來最高。市場已預期聯準會12月9日升息一碼，週五將公布就業報告。",
+      "title": "亞馬遜在re:Invent發表Trainium 3SR晶片與新AI模型",
+      "fact": "AWS在re:Invent發表訓練用晶片Trainium 3SR與開放權重模型Amazon Ergo；亞馬遜12月2日股價收262.47美元，幾乎持平。",
       "source": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
-      "theme": "rates",
-      "publishedAt": null
-    },
-    {
-      "title": "美債10年殖利率報導稱升破5%，交易員押注聯準會升息",
-      "fact": "該報導稱12月1日美國10年期公債殖利率一度升至約5.06%，主因數據強於預期及聯準會官員偏鷹發言；另有報導記載殖利率小跌，數字有出入。",
-      "source": "Unbiased Headlines",
-      "url": "https://unbiasedheadlines.com/article/10-year-treasury-yield-back-above-5-tuesday-as-traders-bet-on-fed-rate-hike-dec",
-      "theme": "rates",
-      "publishedAt": null
-    },
-    {
-      "title": "Marvell單季營收31.6億美元創新高，但盤後股價下跌約5%",
-      "fact": "Marvell第3季營收31.6億美元、年增52%，資料中心營收年增75%；預估下季營收約39億美元。盤後股價跌約5%，公司未說明原因。",
-      "source": "The Motley Fool",
-      "url": "https://fool.com/investing/2026/12/01/why-marvell-stock-is-falling-after-a-record-quarter-and-is-the-stock-a-buy",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-amazon-unveils-new-aws-ai-and-cloud-products-at-reinvent/",
       "theme": "company",
       "publishedAt": null
     },
     {
-      "title": "台股續漲420點收41,540點，三大法人買超257億元",
-      "fact": "12月1日加權指數收41,540.04點、漲420.49點，成交值約1.01兆元；外資買超16.98億元、投信買超238.33億元、自營商買超1.99億元。",
-      "source": "中央社",
-      "url": "https://www.cna.com.tw/news/afe/202612010173.aspx",
-      "theme": "tw",
-      "publishedAt": "2026-12-01T15:08:00+08:00"
-    },
-    {
-      "title": "台積電ADR上漲3.54%",
-      "fact": "台積電ADR於12月1日（美國時間）上漲12.95美元、漲幅3.54%，標題折算台股約2,492.6元。",
-      "source": "Yahoo奇摩股市",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr1%E6%97%A5%E4%B8%8A%E6%BC%B212-95%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%853-54-%E6%8A%98%E5%8F%B0%E8%82%A12492-60%E5%85%83-220145468.html",
-      "theme": "company",
+      "title": "美國貿易代表署發布301產能過剩關稅提案的業界支持聲明",
+      "fact": "USTR於12月2日彙整業界對301條款「結構性產能過剩」關稅提案的支持聲明；台灣在調查名單內，提案仍待公眾意見，尚未定案。",
+      "source": "USTR",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
+      "theme": "trade",
       "publishedAt": null
     },
     {
-      "title": "新台幣小升0.3分，收32.943元",
-      "fact": "12月1日新台幣兌美元收32.943元，升值0.3分，成交量23.85億美元；原因未說明。",
-      "source": "中央社",
-      "url": "https://www.cna.com.tw/news/afe/202612010204.aspx",
-      "theme": "fx",
-      "publishedAt": "2026-12-01T16:06:00+08:00"
-    },
-    {
-      "title": "川普預定12月4日出席台積電亞利桑那新廠動土",
-      "fact": "報導稱川普將於12月4日出席台積電亞利桑那第五期擴建動土，董事長魏哲家等高層出席；黃仁勳、馬斯克是否出席僅為傳聞。",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/01/trump-to-attend-tsmc-new-plant-groundbreaking-ceremony-in-arizona-on-the-4th/",
-      "theme": "company",
-      "publishedAt": "2026-12-01T16:15:00+08:00"
-    },
-    {
-      "title": "金管會預告TISA租稅優惠修法，目標明年上路",
-      "fact": "金管會預告修法，個人投資儲蓄專戶每年最高2.4萬元可自綜合所得扣除，目標2027年1月1日上路，細節待子法訂定。",
-      "source": "中央廣播電臺",
-      "url": "https://www.rti.org.tw/news?uid=3&pid=1054956",
-      "theme": "tw",
-      "publishedAt": "2026-12-01T18:48:00+08:00"
+      "title": "波克夏宣布巴菲特辭世，享壽96歲",
+      "fact": "波克夏海瑟威12月1日（美國時間）宣布榮譽董事長巴菲特辭世，享壽96歲；他已於2026年9月卸任董事長。",
+      "source": "波克夏新聞稿（Business Wire）",
+      "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+      "theme": "other",
+      "publishedAt": null
     }
   ]
 }
