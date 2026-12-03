@@ -1,128 +1,120 @@
 {
   "version": 1,
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T23:21:07Z",
-  "summary": "市場普遍預期聯準會12月9日升息、美債10年期殖利率約5.07%；黃仁勳承認部分晶片流入中國，費半跌2.59%、台積電ADR跌2.04%；台股前一日收跌288點。",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T23:22:00Z",
+  "summary": "美國貿易代表署提議對台灣等14個經濟體加徵301關稅（台灣主案最高15%）；費半大漲3.9%但輝達因國會聽證小跌；台股前一日大漲791點、外資買超363億元。",
   "items": [
     {
-      "title": "台股開高走低收跌288點，盤中震盪逾1,700點",
-      "fact": "12月2日加權指數收41,252點、跌288點，盤中高低差約1,771點；外資賣超約2.67億元、中斷連2買，但買超台積電6,172張，調節記憶體與成熟製程股。",
-      "source": "鉅亨網",
-      "url": "https://news.cnyes.com/news/id/6678321",
-      "theme": "tw",
-      "publishedAt": "2026-12-02T10:08:00Z"
-    },
-    {
-      "title": "新台幣貶4.8分，收32.991元",
-      "fact": "12月2日新台幣兌美元收32.991元、貶值4.8分，成交量18.8億美元；原文未說明原因。",
-      "source": "中央社",
-      "url": "https://www.cna.com.tw/news/afe/202612020211.aspx",
-      "theme": "fx",
-      "publishedAt": "2026-12-02T08:08:00Z"
-    },
-    {
-      "title": "美股漲跌互見：道瓊漲0.63%，那斯達克跌0.45%，輝達跌3%",
-      "fact": "12月2日道瓊收51,257.32點、S&P 500收7,401.26點跌0.04%、那斯達克收24,689.01點；輝達跌3%，醫療類股漲1.7%，成交量偏低。",
-      "source": "Reuters（Free Malaysia Today轉載）",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/wall-street-ends-mixed-as-nvidia-weighs-on-nasdaq",
-      "theme": "demand",
-      "publishedAt": null
-    },
-    {
-      "title": "費城半導體指數跌2.59%，英特爾、美光走弱",
-      "fact": "12月2日費半收9,626.80點、跌2.59%；英特爾跌3.26%、美光跌1.65%、超微跌1.28%、博通跌0.44%。",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/1fa086a7-4a63-46b0-ac2a-86c4675900fa",
-      "theme": "demand",
-      "publishedAt": null
-    },
-    {
-      "title": "台積電ADR跌2.04%，收370.61美元",
-      "fact": "12月2日台積電ADR收370.61美元、跌7.71美元；依5股換1單位與匯率32.991換算，約當台股每股2,445.36元。",
-      "source": "中央社（Yahoo股市轉載）",
-      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr2%E6%97%A5%E4%B8%8B%E8%B7%8C7-71%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%852-04-%E6%8A%98%E5%8F%B0%E8%82%A12445-36%E5%85%83-215158618.html",
-      "theme": "company",
-      "publishedAt": "2026-12-02T21:51:58Z"
-    },
-    {
-      "title": "黃仁勳在眾議院閉門作證，承認部分輝達晶片流入中國",
-      "fact": "黃仁勳在眾議院兩個委員會閉門作證近12小時，宣誓承認部分輝達晶片被轉運到中國，與2025年說法不同；週四將出席參議院銀行委員會公開聽證。",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "theme": "export",
-      "publishedAt": null
-    },
-    {
-      "title": "Marvell上季營收年增52%，股價盤中一度跌約7%",
-      "fact": "Marvell公布第三季營收約31.6億美元、創新高，年增約52%，第四季財測約39億美元（±5%）；12月2日股價盤中一度跌約7%。",
-      "source": "Marvell新聞稿（Business Wire）",
-      "url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction",
-      "theme": "company",
-      "publishedAt": null
-    },
-    {
-      "title": "路透調查：93位經濟學家全數預期聯準會12月9日升息",
-      "fact": "11月30日至12月2日調查的93位經濟學家，全數預期聯準會12月9日升息到4.00%–4.25%；52位預期之後還會再升，理由包括通膨約為目標兩倍。",
-      "source": "Reuters（KFGO轉載）",
-      "url": "https://kfgo.com/2026/12/02/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll/",
-      "theme": "rates",
-      "publishedAt": null
-    },
-    {
-      "title": "美國公債殖利率走高，10年期約5.07%",
-      "fact": "12月2日美國2年期公債殖利率約4.86%、10年期約5.07%，各升約10個基點，美元走強；市場定價下週升息一碼。",
-      "source": "FinScans",
-      "url": "https://finscans.com/news/2026/12/02/us-dollar-rallies-as-2-year-and-10-year-treasury-yields",
-      "theme": "rates",
-      "publishedAt": null
-    },
-    {
-      "title": "ADP：美國11月民間就業增加7.6萬人，略低於預期",
-      "fact": "ADP報告11月民間新增7.6萬個就業，路透調查預期約8萬；10月數字由8.6萬下修為6.7萬。",
-      "source": "Reuters（WNCY轉載）",
-      "url": "https://wncy.com/2026/12/02/us-private-payrolls-increase-moderately-in-november-adp-says/",
-      "theme": "rates",
-      "publishedAt": null
-    },
-    {
-      "title": "伊朗稱荷莫茲海峽再有油輪觸雷起火，尚未獲獨立證實",
-      "fact": "伊朗海軍與革命衛隊稱荷莫茲海峽東段又有油輪觸雷起火，前一天稱有5艘觸雷；說法來自伊朗官方，原文指未獲外部證實。",
-      "source": "Reuters（gCaptain轉載）",
-      "url": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/",
-      "theme": "geo",
-      "publishedAt": null
-    },
-    {
-      "title": "布蘭特油價盤中站上每桶96美元",
-      "fact": "12月2日美東上午布蘭特原油約96.20美元、漲1.49%，WTI約87.96美元、漲1.79%；同時伊朗通報更多油輪觸雷。",
-      "source": "OilPrice.com",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
-      "theme": "energy",
-      "publishedAt": null
-    },
-    {
-      "title": "亞馬遜在re:Invent發表Trainium 3SR晶片與新AI模型",
-      "fact": "AWS在re:Invent發表訓練用晶片Trainium 3SR與開放權重模型Amazon Ergo；亞馬遜12月2日股價收262.47美元，幾乎持平。",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-amazon-unveils-new-aws-ai-and-cloud-products-at-reinvent/",
-      "theme": "company",
-      "publishedAt": null
-    },
-    {
-      "title": "美國貿易代表署發布301產能過剩關稅提案的業界支持聲明",
-      "fact": "USTR於12月2日彙整業界對301條款「結構性產能過剩」關稅提案的支持聲明；台灣在調查名單內，提案仍待公眾意見，尚未定案。",
-      "source": "USTR",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
+      "title": "美國提議對台灣等14經濟體課301關稅，台灣主案最高15%",
+      "fact": "美國貿易代表署以製造業產能過剩為由提議加徵關稅，名單含台灣、日、韓、中國等14個經濟體；台灣主案最高15%、替代方案最高25%，12/3刊登聯邦公報，意見截止2027/1/5。",
+      "source": "KPMG",
+      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html",
       "theme": "trade",
       "publishedAt": null
     },
     {
-      "title": "波克夏宣布巴菲特辭世，享壽96歲",
-      "fact": "波克夏海瑟威12月1日（美國時間）宣布榮譽董事長巴菲特辭世，享壽96歲；他已於2026年9月卸任董事長。",
-      "source": "波克夏新聞稿（Business Wire）",
-      "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+      "title": "台股大漲791點收42,043點，台積電小漲5元",
+      "fact": "12月3日加權指數收42,043.09點、漲791.08點（1.92%）；台積電收2,315元、漲5元，盤中曾跌至2,280元；電子、傳產與資安概念股走強。",
+      "source": "NOWnews",
+      "url": "https://www.nownews.com/news/6897869",
+      "theme": "tw",
+      "publishedAt": "2026-12-03T05:47:26Z"
+    },
+    {
+      "title": "三大法人合計買超526億元，外資買超363億元",
+      "fact": "12月3日集中市場外資及陸資買超約363.21億元、投信買超約90.96億元、自營商合計買超約72.3億元，三大法人合計買超約526.47億元。",
+      "source": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/news/12-3%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85526-47%E5%84%84%E5%85%83-070800615.html",
+      "theme": "tw",
+      "publishedAt": null
+    },
+    {
+      "title": "新台幣升4.5分，收32.946元",
+      "fact": "12月3日新台幣兌美元收32.946元、升值4.5分，成交量19.77億美元；中央社報導未說明原因。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612030196.aspx",
+      "theme": "fx",
+      "publishedAt": "2026-12-03T08:05:00Z"
+    },
+    {
+      "title": "美股漲跌互見：道瓊跌0.2%，那斯達克漲0.34%",
+      "fact": "12月3日道瓊收51,156.87點跌0.20%、標普500收7,405.98點漲0.06%、那斯達克收24,773.02點漲0.34%；美10年債殖利率約5.08%持平。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+      "theme": "rates",
+      "publishedAt": null
+    },
+    {
+      "title": "費城半導體指數大漲3.9%，輝達小跌0.8%",
+      "fact": "12月3日費城半導體指數上漲3.9%，輝達收跌0.8%；Yahoo Finance報導超微漲約6%、英特爾漲約4%、博通漲約1%。",
+      "source": "Rallies.ai／Yahoo Finance",
+      "url": "https://rallies.ai/news/us-stocks-shuffle-to-mixed-close-as-huang-testifies-chips-jump-ff51403e313b254c",
+      "theme": "company",
+      "publishedAt": null
+    },
+    {
+      "title": "黃仁勳出席參院聽證，坦承有晶片遭走私",
+      "fact": "輝達執行長黃仁勳在參議院銀行委員會就晶片走私作證，承認有含輝達晶片的電腦遭走私並承諾阻止；輝達股價盤中跌約3%，收盤跌0.76%至150.57美元。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+      "theme": "export",
+      "publishedAt": null
+    },
+    {
+      "title": "中國大廠傳轉單國產晶片，台積電ADR前日跌2.62%",
+      "fact": "報導引述路透稱騰訊、阿里巴巴、字節跳動將部分2027年輝達預算轉向中國晶片；美國新規限制中國晶片設計商在台積電、三星投片，台積電已暫停部分中國先進製程訂單。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html",
+      "theme": "export",
+      "publishedAt": "2026-12-03T11:21:00Z"
+    },
+    {
+      "title": "美國安局警告加密風險，蘋果、微軟等聯署支持後量子加密",
+      "fact": "美國國家安全局要求加速改用後量子加密，蘋果、亞馬遜、Google、微軟等8家公司聯合聲明支持；另一份官方聲明稱目前無立即廣泛威脅。資安股走強、比特幣大跌。",
+      "source": "MacDailyNews",
+      "url": "https://macdailynews.com/2026/12/03/apple-other-tech-giants-urge-post-quantum-encryption-after-nsa-cybersecurity-warning",
+      "theme": "company",
+      "publishedAt": null
+    },
+    {
+      "title": "比特幣重挫約一成，跌至約5.2萬美元",
+      "fact": "12月3日比特幣跌約9%～12%，盤中跌破51,000美元、為2024年8月以來低點；加密市場市值蒸發約1,700億美元，Strategy跌約15%。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
       "theme": "other",
       "publishedAt": null
+    },
+    {
+      "title": "美國服務業意外升溫，初領失業金降至半世紀低點",
+      "fact": "12月3日公布數據顯示美國服務業活動意外加速、初領失業救濟金人數觸及約半世紀低點、工廠訂單優於預期；下週12月9日聯準會開會。",
+      "source": "Rallies.ai",
+      "url": "https://rallies.ai/news/us-stocks-shuffle-to-mixed-close-as-huang-testifies-chips-jump-ff51403e313b254c",
+      "theme": "rates",
+      "publishedAt": null
+    },
+    {
+      "title": "伊朗稱油輪在荷莫茲海峽觸雷爆炸",
+      "fact": "伊朗革命衛隊海軍透過法爾斯通訊社稱，一艘油輪試圖離開荷莫茲海峽時觸雷爆炸起火；路透未能獨立證實，報導未提傷亡。",
+      "source": "Reuters（經KWSN轉載）",
+      "url": "https://kwsn.com/2026/12/03/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/",
+      "theme": "geo",
+      "publishedAt": "2026-12-03T04:56:00Z"
+    },
+    {
+      "title": "國際油價小幅走低，布蘭特約90美元",
+      "fact": "12月3日盤中布蘭特原油約每桶90美元、西德州原油約85美元，價格持平至小跌；報導同時提到伊朗在荷莫茲海峽恢復攻擊。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+      "theme": "energy",
+      "publishedAt": null
+    },
+    {
+      "title": "金管會放寬小型上市櫃公司永續揭露門檻",
+      "fact": "金管會預告調整第3階段接軌IFRS永續揭露準則對象，資本額20億～50億元等公司自117會計年度適用，相關修正預計116年1月1日施行，小型公司溫室氣體確信多改自願。",
+      "source": "中央社（華視轉載）",
+      "url": "https://news.cts.com.tw/cna/money/202612/202612033108250.html",
+      "theme": "tw",
+      "publishedAt": "2026-12-03T13:04:00Z"
     }
   ]
 }
