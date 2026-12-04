@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T23:40:00Z",
+  "summary": "輝達延後季報並承認晶片曾流入中國、美國會擬加嚴AI晶片管制，加上美國11月就業意外減少，美股那斯達克跌2.37%；台股前一日重挫1,079點，11月外資匯出與賣超皆創紀錄。",
+  "items": [
+    {
+      "title": "美股重挫：那斯達克跌2.37%，AI股領跌",
+      "fact": "12/4美股收盤道瓊跌0.77%至50,760點、標普500跌1.47%、那斯達克跌2.37%；10年期美債殖利率降至約5.02%。報導指OpenAI營收消息與輝達申報延後拖累科技股。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html",
+      "theme": "demand",
+      "publishedAt": "2026-12-04T21:03:00Z"
+    },
+    {
+      "title": "美國11月非農就業意外減少6,000人，失業率4%",
+      "fact": "美國11月非農就業減少6,000人，市場原預期增加約8～9萬人；失業率約4%，平均時薪月增0.2%、年增3%。報導指多數經濟學家仍預期聯準會下週升息。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "theme": "rates",
+      "publishedAt": null
+    },
+    {
+      "title": "輝達延後提交季報，稱財報內控有重大缺失",
+      "fact": "輝達向SEC表示需更多時間完成10-Q季報，原因包括財報內控重大缺失、重新評估在台灣的部分管制產品出貨是否合規，以及黃仁勳國會作證與相關調查；股價當日跌7.81%收138.81美元。",
+      "source": "The National（引述輝達向SEC申報）",
+      "url": "https://thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec",
+      "theme": "company",
+      "publishedAt": null
+    },
+    {
+      "title": "黃仁勳參院作證，首度承認先進晶片曾被走私至中國",
+      "fact": "黃仁勳12/3在美國參議院銀行委員會公開聽證中，首度承認輝達先進晶片曾被走私或轉運到中國，與公司過去說法不同。",
+      "source": "AEI／ISW",
+      "url": "https://www.aei.org/commentary/china-taiwan-update-december-4-2026/",
+      "theme": "export",
+      "publishedAt": null
+    },
+    {
+      "title": "美國會擬將三項AI晶片對中管制納入國防授權法",
+      "fact": "美國兩院領袖同意把三項法案併入國防授權法（NDAA）：禁止對中國出售Blackwell級晶片至少18個月、要求先進晶片位置追蹤、要求設備生產國比照美方管制；仍待最終通過，白宮未公開表態。",
+      "source": "N環球",
+      "url": "https://nglobenews.com/en/article/us-congress-ndaa-chip-export-controls-china-2026-12-04",
+      "theme": "export",
+      "publishedAt": null
+    },
+    {
+      "title": "報導稱OpenAI營收低於內部目標約兩成",
+      "fact": "華爾街日報報導，OpenAI 11月底年化營收約500億美元，兩個月大致持平、比內部目標低約20%；美股盤前多檔晶片股因此走低。",
+      "source": "Fast Company（引述WSJ）",
+      "url": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares",
+      "theme": "demand",
+      "publishedAt": "2026-12-04T13:41:00Z"
+    },
+    {
+      "title": "台股重挫1,079點收40,963點，外資賣超412億元",
+      "fact": "12/4加權指數跌2.57%收40,963.46點，成交8,507.7億元；台積電跌2.38%收2,260元。報導指市場擔心美國加強審查AI晶片出口，外資賣超約412億元。",
+      "source": "中央社 Focus Taiwan",
+      "url": "https://focustaiwan.tw/business/202612040013",
+      "theme": "tw",
+      "publishedAt": null
+    },
+    {
+      "title": "新台幣貶3.5分收32.981元，央行：美國升息後強勢美元將見頂",
+      "fact": "新台幣12/4收32.981元、盤中一度跌破33元，本週累貶0.14%。央行外匯局長表示市場已反映聯準會12月升息，升息且通膨受控後強勢美元可望見頂。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612040251.aspx",
+      "theme": "fx",
+      "publishedAt": "2026-12-04T18:45:00+08:00"
+    },
+    {
+      "title": "金管會：11月外資淨匯出82.78億美元、賣超台股9,906億元皆創紀錄",
+      "fact": "金管會統計11月外陸資淨匯出82.78億美元（約2,727億元），上市櫃合計賣超9,906億元，均為單月歷史紀錄。原因未說明。",
+      "source": "聯合新聞網",
+      "url": "https://udn.com/news/story/7239/9920945",
+      "theme": "tw",
+      "publishedAt": "2026-12-04T19:22:00+08:00"
+    },
+    {
+      "title": "川普稱台積電對美投資增至3,650億美元，台積電澄清仍為2,650億",
+      "fact": "川普12/4出席台積電亞利桑那廠擴建動土典禮時稱對美投資將增至3,650億美元，未說明細節；台積電澄清目前公布的對美總投資為2,650億美元。",
+      "source": "VOCO News",
+      "url": "https://news.vocofm.com/%E8%B2%A1%E7%B6%93%E6%96%B0%E8%81%9E/215709/",
+      "theme": "company",
+      "publishedAt": "2026-12-05T07:03:00+08:00"
+    },
+    {
+      "title": "經濟部核准台積電18.8億美元赴日與Sony合資影像感測器廠",
+      "fact": "經濟部投審會12/4核准台積電投資約2,820億日圓於熊本與Sony合資生產影像感測器，預計2029年量產；同日也核准緯穎美國子公司增資2.5億美元、仁寶8,000萬美元收購案。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612040198.aspx",
+      "theme": "tw",
+      "publishedAt": null
+    },
+    {
+      "title": "油價跌1.4%，布蘭特收91.63美元、週線收黑",
+      "fact": "12/4西德州原油跌1.4%收83.15美元、布蘭特跌1.4%收91.63美元，本週下跌。報導提到美國就業數據疲弱、市場預期2027年供過於求及年底交易清淡。",
+      "source": "Rigzone",
+      "url": "https://rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
+      "theme": "energy",
+      "publishedAt": null
+    }
+  ]
+}
