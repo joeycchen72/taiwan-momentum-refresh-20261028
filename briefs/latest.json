@@ -1,14 +1,96 @@
-{"version":1,"date":"2026-12-21","generatedAt":"2026-12-20T23:22:20Z","summary":"美國參議院通過AI晶片出口管制法案、最快今天送眾院表決；川普稱台灣晶片「中國製」遭外交部反駁；伊朗革命衛隊宣稱荷莫茲海峽再有油輪起火，油價風險仍在。","items":[
-{"title":"美參院通過AI晶片出口管制法案，眾院最快週一表決","fact":"參議院12月20日以無異議通過《出口管制現代化法》，納入晶片位置驗證、國會審查對中晶片銷售、遠端存取管制等條款；眾院預計週一以三分之二門檻表決，通過後送總統簽署。","source":"SiliconANGLE","url":"https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/","theme":"export","publishedAt":null},
-{"title":"法案另將外國半導體設備商納入管制範圍","fact":"同一法案包含MATCH Act，對持續向中國出售關鍵製程設備的外國設備商套用美國出口管制，報導指ASML可能受進一步限制。","source":"SiliconANGLE","url":"https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/","theme":"export","publishedAt":null},
-{"title":"實體清單擴大，分析師：二線供應鏈出貨與行政成本壓力增","fact":"美商務部上週五新增47個實體，含10家台灣公司與2名個人，未包括台積電、鴻海、廣達；分析師預期大廠短期營收影響有限，但伺服器代工、零組件等二線廠可能面臨出貨延遲與審查成本。","source":"Taipei Times","url":"https://www.taipeitimes.com/News/biz/archives/2026/12/21/2003869807","theme":"export","publishedAt":null},
-{"title":"川普稱台灣製晶片是「中國製」，外交部反駁","fact":"川普12月18日談出口管制時把台灣製晶片說成中國製；外交部19日回應「台灣製造就是台灣製造」，美方官員向中央社表示對台政策未改變。","source":"Taipei Times","url":"https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869782","theme":"geo","publishedAt":null},
-{"title":"川普：與習近平晚宴幾乎沒談台灣","fact":"川普12月18日表示，16日與習近平晚宴時台灣議題著墨很少，希望台海和平；美國國務院官員稱中方說法不準確，美國對台政策不變。","source":"Taipei Times","url":"https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869783","theme":"geo","publishedAt":null},
-{"title":"伊朗革命衛隊稱荷莫茲海峽4艘油輪爆炸起火","fact":"伊朗革命衛隊海軍稱週六有4艘油輪在荷莫茲海峽轉運原油時爆炸起火，伊方歸因於水雷；路透未能立即獨立證實。美國務卿盧比歐稱距離結束與伊朗戰爭並未更近。","source":"Express Tribune（引述Reuters）","url":"https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says","theme":"energy","publishedAt":"2026-12-19T19:55:27Z"},
-{"title":"國內油價連14週凍漲，布蘭特收90.02美元","fact":"中油、台塑本週汽柴油價格不調整，92無鉛每公升31.2元；中油計價的70%杜拜+30%布蘭特均價上週降至83.75美元，布蘭特期貨週五收90.02美元。","source":"Taipei Times","url":"https://www.taipeitimes.com/News/biz/archives/2026/12/21/2003869809","theme":"energy","publishedAt":null},
-{"title":"新台幣上週均價33.096元，略貶","fact":"中油引述數據，新台幣上週平均匯率為1美元兌33.096元，前一週為33.011元，略為走貶。","source":"Taipei Times","url":"https://www.taipeitimes.com/News/biz/archives/2026/12/21/2003869809","theme":"fx","publishedAt":null},
-{"title":"台股距10月高點仍跌逾兩成，分析師看盤整","fact":"加權指數12月18日收38,437點，今年仍漲約32.7%，但較10月盤中高點49,968點低逾1.1萬點；分析師認為後市可能進入盤整。","source":"中央社 Focus Taiwan","url":"https://focustaiwan.tw/business/202612200007","theme":"tw","publishedAt":"2026-12-20T18:19:00+08:00"},
-{"title":"本週美國公布PCE物價，聖誕假期美股提早收盤","fact":"美國週三公布第三季GDP終值與11月PCE物價，週四美股提早收盤、週五休市；中國週一公布貸款市場報價利率（LPR）。","source":"Admiral Markets","url":"https://admiralmarkets.com/analytics/traders-blog/stock-futures-sunday-20-december-2026","theme":"rates","publishedAt":null},
-{"title":"美國國會通過NASA授權法，含台美太空合作條款","fact":"眾議院以413比10、參議院於週五通過2026年NASA授權法，要求NASA於生效90天內研議擴大與台灣民用太空合作；尚待總統簽署，外交部表達感謝。","source":"Taipei Times","url":"https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869773","theme":"tw","publishedAt":null},
-{"title":"Google前可解釋性團隊負責人以AI安全為由離職","fact":"Neel Nanda表示已從Google離職，認為AI安全研究進度不夠快；這是本月第二位以AI安全為由離開的Google工程師，Google未立即回應。","source":"Taipei Times（AP）","url":"https://www.taipeitimes.com/News/biz/archives/2026/12/21/2003869811","theme":"company","publishedAt":null}
-]}
+{
+"version": 1,
+"date": "2026-12-22",
+"generatedAt": "2026-12-21T23:22:16Z",
+"summary": "美眾院通過AI晶片出口管制法案、待川普簽署；美股連四漲但10年債殖利率升破5%；台股前一日大漲1083點、外資買超472億元。",
+"items": [
+{
+"title": "美眾院331票對0通過AI晶片出口管制法案，送川普簽署",
+"fact": "眾院12月21日以331比0通過參院週末已通過的晶片出口管制法案，要求出口晶片具位置驗證、提高違規罰則、禁止輝達Blackwell晶片售中，接下來送總統簽署。",
+"source": "AP（KY3轉載）",
+"url": "https://www.ky3.com/2026/12/21/house-passes-bill-tighten-ai-export-controls-aftermath-nvidia-hearings/",
+"theme": "export",
+"publishedAt": "2026-12-21T23:14:00Z"
+},
+{
+"title": "美股連四漲，標普500漲0.7%創10月以來最長連漲",
+"fact": "12月21日標普500漲0.66%至7,349.16點，道瓊漲225點至49,799.83點，那斯達克漲0.52%至25,017.28點；美聯社報導將漲勢連結到AI相關股回溫。",
+"source": "AP",
+"url": "https://www.thenewpulsefm.com/2026/12/21/20158/",
+"theme": "demand",
+"publishedAt": "2026-12-21T22:21:00Z"
+},
+{
+"title": "美晶片股分化：博通漲2.4%，超微跌1.5%、美光跌0.8%",
+"fact": "12月21日博通漲2.4%、超微跌1.5%、美光跌0.8%，輝達在國會調查晶片流入中國的陰影下震盪後小漲0.2%。",
+"source": "AP",
+"url": "https://www.thenewpulsefm.com/2026/12/21/20158/",
+"theme": "company",
+"publishedAt": "2026-12-21T22:21:00Z"
+},
+{
+"title": "美10年期公債殖利率升至5.01%，多位聯準會官員預期明年再升息",
+"fact": "美10年期公債殖利率12月21日由4.98%升至5.01%；美聯社指出油價與殖利率上升加重通膨疑慮，許多聯準會官員預期明年至少再升息兩次。",
+"source": "AP",
+"url": "https://www.thenewpulsefm.com/2026/12/21/20158/",
+"theme": "rates",
+"publishedAt": "2026-12-21T22:21:00Z"
+},
+{
+"title": "布蘭特原油漲0.7%至每桶90.61美元",
+"fact": "布蘭特原油12月21日上漲0.7%至每桶90.61美元，同時中東荷莫茲海峽一帶油輪遇襲事件持續。",
+"source": "AP",
+"url": "https://www.thenewpulsefm.com/2026/12/21/20158/",
+"theme": "energy",
+"publishedAt": "2026-12-21T22:21:00Z"
+},
+{
+"title": "伊朗擴大在荷莫茲海峽與波斯灣攻擊，油輪遇襲",
+"fact": "在美國封鎖下，伊朗擴大在荷莫茲海峽與波斯灣的攻擊，擊中油輪及伊拉克南部一艘燃料裝載船；伊拉克巴斯拉另有兩艘油輪遭無人機擊中。",
+"source": "FDD Overnight Brief",
+"url": "https://www.fdd.org/overnight-brief/december-21-2026/",
+"theme": "geo",
+"publishedAt": null
+},
+{
+"title": "台股大漲1083點收39,521點，台積電漲70元至2,195元",
+"fact": "加權指數12月21日漲1,083點、漲幅2.82%，收39,521點，成交7,249.96億元較前一日破兆縮量；台積電收2,195元、漲3.29%。",
+"source": "ETtoday財經雲",
+"url": "https://finance.ettoday.net/news/3292378",
+"theme": "tw",
+"publishedAt": "2026-12-21T05:35:00Z"
+},
+{
+"title": "外資買超台股472億元，新台幣升7.3分收33.032元",
+"fact": "12月21日外資及陸資買超台股472.15億元，三大法人合計買超602.88億元；新台幣兌美元升7.3分收33.032元，報導指美元指數自21個月高點回落。",
+"source": "鉅亨網",
+"url": "https://news.cnyes.com/news/id/6700588",
+"theme": "fx",
+"publishedAt": null
+},
+{
+"title": "美國實體清單納入10家台企與2人，經濟部啟動晶片轉運調查",
+"fact": "美國商務部將10家台灣企業與2名個人列入出口管制實體清單，經濟部12月19日宣布調查，將分析出口資料並實地查訪；報導未列出完整名單。",
+"source": "DIGITIMES",
+"url": "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000778843_6QB7AQA658OE6J251FMJC",
+"theme": "export",
+"publishedAt": "2026-12-21T01:38:00Z"
+},
+{
+"title": "通用汽車納入那斯達克100大漲7.4%，Anthropic同日跌4.2%",
+"fact": "12月21日通用汽車加入那斯達克100後大漲7.4%，為標普500漲幅最大；同日加入該指數的Anthropic跌4.2%，結束六日連漲。",
+"source": "AP",
+"url": "https://www.thenewpulsefm.com/2026/12/21/20158/",
+"theme": "company",
+"publishedAt": "2026-12-21T22:21:00Z"
+},
+{
+"title": "台灣再接收3架F-16V戰機",
+"fact": "台灣在多年延宕後，再從美國接收三架F-16V戰機。",
+"source": "FDD Overnight Brief",
+"url": "https://www.fdd.org/overnight-brief/december-21-2026/",
+"theme": "geo",
+"publishedAt": null
+}
+]
+}
