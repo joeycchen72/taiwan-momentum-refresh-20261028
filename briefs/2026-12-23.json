@@ -1,0 +1,112 @@
+{
+ "version": 1,
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-22T23:45:00Z",
+ "summary": "美國晶片出口管制法案引發歐洲批評、輝達遭S&P降評，美股晶片股走弱；台股前一日重挫853點、新台幣貶至33.12元；荷莫茲油輪攻擊擴大，布蘭特原油漲3.6%。",
+ "items": [
+  {
+   "title": "台股12/22重挫853點收38,667點，台積電跌50元",
+   "fact": "加權指數收38,667.49點、跌853.20點（2.15%），成交值7,071.86億元；台積電收2,145元跌50元；三大法人合計賣超191.27億元，其中外資賣超158.11億元。",
+   "source": "聯合新聞網",
+   "url": "https://udn.com/news/story/7251/9955656",
+   "theme": "tw",
+   "publishedAt": "2026-12-22T15:16:00+08:00"
+  },
+  {
+   "title": "新台幣終止連升，收33.12元、貶8.8分",
+   "fact": "新台幣兌美元12月22日收33.12元，貶值8.8分，台北外匯經紀公司成交金額14.57億美元；本文未說明原因。",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612220179.aspx",
+   "theme": "fx",
+   "publishedAt": "2026-12-22T16:05:00+08:00"
+  },
+  {
+   "title": "美股收黑：那斯達克跌1.1%，標普500跌0.4%",
+   "fact": "12月22日標普500收7,318.07點跌0.4%，道瓊收49,781.23點小跌18.60點，那斯達克收24,745.98點跌1.1%，羅素2000跌0.7%。",
+   "source": "AP（Yahoo Finance轉載）",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html",
+   "theme": "demand",
+   "publishedAt": null
+  },
+  {
+   "title": "晶片出口管制法案送川普後，荷蘭、歐盟提出批評",
+   "fact": "參眾兩院通過的晶片出口管制整合法案將要求盟國限制更多對中國的晶片設備銷售；荷蘭政府稱其不必要，歐盟官員也批評，中國外交部要求美方勿將貿易政治化；白宮未說明是否簽署。",
+   "source": "Reuters（The Daily Star轉載）",
+   "url": "https://www.thedailystar.net/news/world/united-states/news/us-house-approves-broad-chips-export-control-legislation-sends-bill-trump-4366741",
+   "theme": "export",
+   "publishedAt": null
+  },
+  {
+   "title": "輝達盤中跌逾4%、Marvell跌逾9%，晶片股走弱",
+   "fact": "美東時間22日中午，輝達跌4.40%、Marvell跌9.46%，文章將晶片股下跌連結到國會通過出口管制法案；同時MP Materials漲11.72%，能源類股表現最強。",
+   "source": "The Motley Fool（Nasdaq轉載）",
+   "url": "https://www.nasdaq.com/articles/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-new-china-chip-restrictions",
+   "theme": "company",
+   "publishedAt": "2026-12-22T13:24:00-05:00"
+  },
+  {
+   "title": "S&P調降輝達信用評等一級至AA-，展望負向",
+   "fact": "S&P Global Ratings將輝達評等由AA降至AA-、展望負向，理由為可能違反出口管制及高層監督不足的治理疑慮。",
+   "source": "CNBC",
+   "url": "https://cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "theme": "company",
+   "publishedAt": null
+  },
+  {
+   "title": "中東油輪攻擊擴大，布蘭特原油漲3.6%至93.90美元",
+   "fact": "12月22日布蘭特2月期貨漲3.6%收每桶93.90美元，WTI漲3.3%收84.34美元；油輪攻擊已延伸至阿曼、阿聯外海轉運區及紅海。",
+   "source": "Bloomberg（Rigzone轉載）",
+   "url": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article",
+   "theme": "energy",
+   "publishedAt": "2026-12-22T15:45:00-05:00"
+  },
+  {
+   "title": "伊朗革命衛隊稱荷莫茲海峽四艘油輪爆炸起火",
+   "fact": "伊朗革命衛隊海軍稱四艘「違規」油輪在荷莫茲海峽爆炸起火，其中兩艘在未經許可的船對船轉運時被擊中；此說法僅來自伊朗方面，未獲獨立證實。",
+   "source": "TASS",
+   "url": "https://tass.com/world/2239397",
+   "theme": "geo",
+   "publishedAt": null
+  },
+  {
+   "title": "美國12月消費者信心大降至92.2，遠低於預期",
+   "fact": "世界大型企業研究會12月消費者信心指數92.2，較前月下滑10.2點，預期為103.7；其中預期指數73.8。",
+   "source": "Babypips市場回顧",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
+   "theme": "demand",
+   "publishedAt": null
+  },
+  {
+   "title": "美10年期公債殖利率持平於5.02%，美元指數小跌",
+   "fact": "12月22日美國10年期公債殖利率收在5.02%持平，美元指數約106.11小跌0.04%，金價約3,600美元跌0.6%。",
+   "source": "Babypips市場回顧",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
+   "theme": "rates",
+   "publishedAt": null
+  },
+  {
+   "title": "美國今晚公布11月PCE物價與第三季GDP終值",
+   "fact": "美國將於美東時間12月23日8:30（台北時間23日21:30）公布11月PCE物價指數、個人消費支出及第三季GDP終值。",
+   "source": "FinancialJuice經濟日曆",
+   "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/",
+   "theme": "rates",
+   "publishedAt": null
+  },
+  {
+   "title": "川普對進口無煙煤課100%關稅，2027年1月11日生效",
+   "fact": "川普簽署公告以國家安全為由對進口無煙煤課100%關稅，歐盟、日本等夥伴上限15%、英國10%，2027年1月11日生效。",
+   "source": "Quartz",
+   "url": "https://qz.com/trump-anthracite-coal-tariff-100-percent-national-security-122226",
+   "theme": "trade",
+   "publishedAt": null
+  },
+  {
+   "title": "金管會將訂銀行行員不當銷售四類紅線，明年上半年上路",
+   "fact": "金管會規劃訂定銀行行員濫用職權的負面清單，規範四類不當銷售行為，目標明年上半年實施。",
+   "source": "中央社（華視轉載）",
+   "url": "https://news.cts.com.tw/cna/money/202612/202612223114783.html",
+   "theme": "tw",
+   "publishedAt": null
+  }
+ ]
+}
