@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-25T23:22:01Z",
+ "summary": "台積電ADR溢價收斂、2027年首場法說訂1/14；中國在台灣東部海域再辦海上「執法」行動；台股12/25休市，下週一12/28恢復交易、年底剩4個交易日。",
+ "items": [
+  {
+   "title": "台積電ADR溢價收斂至8.5%，聯電、日月光ADR溢價近乎歸零",
+   "fact": "12/24美股半日盤台積電ADR收348.11美元、跌0.50%，溢價由前一日12.14%降至8.52%；聯電ADR跌2.49%、日月光ADR跌1.78%，溢價均約0.5%。",
+   "source": "蕃新聞（yam）",
+   "url": "https://n.yam.com/Article/20261225943622",
+   "theme": "company",
+   "publishedAt": "2026-12-24T23:30:00Z"
+  },
+  {
+   "title": "台積電2027年首場法說會訂1月14日",
+   "fact": "台積電將於1月14日舉行法說會；報導指分析師預估第4季EPS首度超過30元、全年逾100元，屬分析師預估而非公司財測。",
+   "source": "中時新聞網",
+   "url": "https://www.chinatimes.com/realtimenews/20261225001042-260410",
+   "theme": "company",
+   "publishedAt": "2026-12-25T00:32:00Z"
+  },
+  {
+   "title": "台股12/25休市，下週一12/28恢復交易、年底剩4個交易日",
+   "fact": "12/25行憲紀念日台股休市，交割順延；下一交易日為12/28（週一），之後是2026年封關前最後四個交易日。12/24加權指數收38,040點。",
+   "source": "方格子（老韭投資筆記）",
+   "url": "https://vocus.cc/article/6b2da264fd8978000133851a",
+   "theme": "tw",
+   "publishedAt": "2026-12-24T22:40:00Z"
+  },
+  {
+   "title": "油價本週持平，阿曼外海再有油輪遭擊中",
+   "fact": "12/24布蘭特原油漲0.7%收90.80美元、WTI跌0.44%收80.93美元，週線大致持平；川普排除立即對伊朗動武，阿曼外海一艘油輪遭不明飛行物擊中，3名船員受傷。",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+   "theme": "energy",
+   "publishedAt": "2026-12-25T08:25:30Z"
+  },
+  {
+   "title": "中國在台灣東部海域展開第二次海上「執法」行動",
+   "fact": "中國交通部派海事單位在台灣東部海域進行執法與搜救演練，稱針對日菲海域劃界談判；海巡署派船監控，表示未進入限制水域。國防部24小時內偵獲共機23架次、共艦6艘。",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/25/china-stages-second-maritime-law-enforcement-operation-east-of-taiwan/",
+   "theme": "geo",
+   "publishedAt": "2026-12-25T13:07:00Z"
+  },
+  {
+   "title": "國防院研究：中國公務船在台周邊活動量增至去年7倍",
+   "fact": "國防安全研究院研究指出，6月起中國公務船活動轉為高強度常態化，目前每日平均約4艘在台灣附近，是去年的7倍；海軍艦艇偵獲數與去年相近。",
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110",
+   "theme": "geo",
+   "publishedAt": null
+  },
+  {
+   "title": "本季美股11大類股僅科技股下跌，輝達季跌近38%",
+   "fact": "9/30至12/24，標普500科技類股ETF（XLK）跌14.27%，是唯一下跌類股；同期輝達跌37.9%，標普500指數跌約2.9%，公用事業約漲10.8%。",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/",
+   "theme": "demand",
+   "publishedAt": "2026-12-25T21:02:00Z"
+  },
+  {
+   "title": "日本東京核心CPI升至3.1%，內閣通過史上最大預算",
+   "fact": "東京12月核心CPI年增3.1%（前月2.9%）；日本內閣通過151.7兆日圓新年度預算、較今年增24%；美元兌日圓在161.8附近，未突破161.98。",
+   "source": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2026/12/25/usd-jpy-forecast-dollar-capped-at-161-98-as-record-budget-offsets-tokyo-cpi/",
+   "theme": "fx",
+   "publishedAt": "2026-12-25T13:06:47Z"
+  },
+  {
+   "title": "耶誕節亞股交投清淡，香港、南韓休市",
+   "fact": "12/25早盤日經225指數跌0.4%至60,347點、上證指數跌0.1%；香港與南韓股市因耶誕節休市。",
+   "source": "Malay Mail（法新社）",
+   "url": "https://www.malaymail.com/news/money/2026/12/25/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions/248426",
+   "theme": "other",
+   "publishedAt": "2026-12-25T03:36:00Z"
+  },
+  {
+   "title": "金管會：上市櫃企業營運持續指引預計明年1月出爐",
+   "fact": "金管會主委報告，銀行業營運持續手冊已於12月核備，上市櫃企業版預計2027年1月完成；34家本國銀行已完成資料境外備份。",
+   "source": "蕃新聞（yam）",
+   "url": "https://n.yam.com/Article/20261225797649",
+   "theme": "tw",
+   "publishedAt": "2026-12-25T02:06:00Z"
+  }
+ ]
+}
