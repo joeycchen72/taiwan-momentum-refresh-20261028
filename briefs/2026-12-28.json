@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-27T23:30:00Z",
+ "summary": "週末美股與台股都休市，沒有新的收盤價；伊朗宣稱荷莫茲海峽有4艘油輪觸雷（未經獨立證實），胡塞組織宣稱攻擊利雅德電廠；中國說已完成對美貿易壁壘調查，但結果暫不公布。",
+ "items": [
+  {
+   "title": "伊朗宣稱4艘油輪在荷莫茲海峽觸雷爆炸",
+   "fact": "伊朗海軍週日表示有4艘「違規」油輪在荷莫茲海峽觸雷爆炸，說法未經獨立證實；伊朗總統同日宣布飛彈與無人機全天候生產，國防占明年預算12.9%。",
+   "source": "IANS（NationPress）",
+   "url": "https://www.nationpress.com/international/four-tankers-hit-mines-explode-in-hormuz-iran",
+   "theme": "geo",
+   "publishedAt": "2026-12-27T15:06:00Z"
+  },
+  {
+   "title": "胡塞組織宣稱攻擊沙烏地利雅德電廠與雷達站",
+   "fact": "胡塞組織12/26宣稱攻擊利雅德電廠與雷達站，利雅德有碎片造成2死24傷；伊拉克民兵也宣稱12/24對科威特發動無人機攻擊。",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422",
+   "theme": "geo",
+   "publishedAt": "2026-12-26T18:11:00Z"
+  },
+  {
+   "title": "中國完成兩項對美貿易壁壘調查，結果暫不公布",
+   "fact": "中國表示已完成3月啟動的兩項調查，針對美方影響供應鏈與限制綠色產品貿易的做法；尚未公布結論，也沒有說何時公布。",
+   "source": "Reuters（US News轉載）",
+   "url": "https://www.usnews.com/news/top-news/articles/2026-12-27/china-completes-us-trade-barrier-probes-holds-back-findings",
+   "theme": "trade",
+   "publishedAt": null
+  },
+  {
+   "title": "台經院：11月製造業信心微升，服務業連5個月下滑",
+   "fact": "台經院11月製造業營業氣候測驗點升0.59點至99.66，服務業降1.57點至89.42、連5降，營建業降2.09點至107.02；台經院提到11月加權指數跌9.05%。",
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870182",
+   "theme": "tw",
+   "publishedAt": null
+  },
+  {
+   "title": "中油、台塑化國內油價連續第15週不調整",
+   "fact": "國際原油連兩週上漲，但兩大煉油廠本週汽柴油價格不變，92／95／98無鉛每公升31.2／32.7／34.7元；中油表示新台幣走強抵銷部分成本。",
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870185",
+   "theme": "energy",
+   "publishedAt": null
+  },
+  {
+   "title": "亞洲連假期間駭客攻擊增加，多家金融與企業受害",
+   "fact": "彭博報導，中國第三方支付結算帳戶、日本郵貯銀行、新加坡NHG Health、韓國關稅廳與三星電子等傳出遭入侵或資料外洩，銀行召回人員加強防護。",
+   "source": "Taipei Times（Bloomberg）",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870183",
+   "theme": "other",
+   "publishedAt": null
+  },
+  {
+   "title": "明年總預算審議嚴重延宕（自由時報頭條）",
+   "fact": "中央社整理週日各報頭條，自由時報報導明年度中央政府總預算面臨嚴重延宕；細節與影響範圍原文未說明。",
+   "source": "Focus Taiwan（中央社）",
+   "url": "https://focustaiwan.tw/society/202612270002",
+   "theme": "tw",
+   "publishedAt": "2026-12-27T04:57:00Z"
+  },
+  {
+   "title": "政府2027年三項生醫計畫：藥品韌性、健康台灣、生技基金",
+   "fact": "經濟日報整理，國家藥品韌性計畫第二期編60億元、健康台灣計畫增100億元，另有100億元生技基金2027年啟動。",
+   "source": "經濟日報",
+   "url": "https://money.udn.com/money/story/5607/9965361",
+   "theme": "tw",
+   "publishedAt": "2026-12-27T19:18:00Z"
+  },
+  {
+   "title": "壽險業不動產投資餘額創新高",
+   "fact": "經濟日報報導壽險業不動產投資餘額創新高，南山、凱基、台灣人壽等積極布局，總額逾1,300億元，標的從辦公大樓轉向物流倉儲、科技辦公與都更。",
+   "source": "經濟日報",
+   "url": "https://money.udn.com/money/story/5607/9965361",
+   "theme": "tw",
+   "publishedAt": "2026-12-27T19:18:00Z"
+  },
+  {
+   "title": "CES 2027將於1月6～9日舉行，鴻海、聯發科等台廠參展",
+   "fact": "CES 2027主題為「智慧時代」，聚焦AI、機器人、數位健康、智慧移動與太空科技；經濟日報點名鴻海、上銀、聯發科等台廠參與。",
+   "source": "經濟日報",
+   "url": "https://money.udn.com/money/story/5607/9965361",
+   "theme": "demand",
+   "publishedAt": "2026-12-27T19:18:00Z"
+  }
+ ]
+}

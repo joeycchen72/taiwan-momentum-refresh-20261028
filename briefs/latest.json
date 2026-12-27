@@ -1,104 +1,88 @@
 {
  "version": 1,
- "date": "2026-12-27",
- "generatedAt": "2026-12-26T23:22:37Z",
- "summary": "美國晶片出口管制法案待川普1/1前簽署、中國揚言反制；金管會要求銀行辦信貸不得把股票ETF市值算進月收入；本週美股標普漲約1.8%但費半跌約4.4%。",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-27T23:30:00Z",
+ "summary": "週末美股與台股都休市，沒有新的收盤價；伊朗宣稱荷莫茲海峽有4艘油輪觸雷（未經獨立證實），胡塞組織宣稱攻擊利雅德電廠；中國說已完成對美貿易壁壘調查，但結果暫不公布。",
  "items": [
   {
-   "title": "美晶片出口管制法案待簽署，期限1月1日",
-   "fact": "眾議院12/21一致通過《出口管制現代化法》，限制輝達先進晶片（含Blackwell、H200分級）銷往中國；川普表示會簽，須在1/1前簽署或否決，截至週六早上尚未見簽署報導。",
-   "source": "FinanceFeeds",
-   "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/",
-   "theme": "export",
-   "publishedAt": "2026-12-26T06:58:00Z"
+   "title": "伊朗宣稱4艘油輪在荷莫茲海峽觸雷爆炸",
+   "fact": "伊朗海軍週日表示有4艘「違規」油輪在荷莫茲海峽觸雷爆炸，說法未經獨立證實；伊朗總統同日宣布飛彈與無人機全天候生產，國防占明年預算12.9%。",
+   "source": "IANS（NationPress）",
+   "url": "https://www.nationpress.com/international/four-tankers-hit-mines-explode-in-hormuz-iran",
+   "theme": "geo",
+   "publishedAt": "2026-12-27T15:06:00Z"
   },
   {
-   "title": "美中延長布山貿易休戰至2027年7月，中方仍警告晶片法案將反制",
-   "fact": "美財長貝森特週三宣布美中貿易休戰延長六個月至2027年7月10日，雙方週四確認；中國外交部週五表示若美方推動晶片法案將採取反制措施，未點名產品。",
-   "source": "Antigua News",
-   "url": "https://antigua.news/2026/12/26/sp-500-chip-stocks-us-china-truce-christmas-week-2026",
+   "title": "胡塞組織宣稱攻擊沙烏地利雅德電廠與雷達站",
+   "fact": "胡塞組織12/26宣稱攻擊利雅德電廠與雷達站，利雅德有碎片造成2死24傷；伊拉克民兵也宣稱12/24對科威特發動無人機攻擊。",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422",
+   "theme": "geo",
+   "publishedAt": "2026-12-26T18:11:00Z"
+  },
+  {
+   "title": "中國完成兩項對美貿易壁壘調查，結果暫不公布",
+   "fact": "中國表示已完成3月啟動的兩項調查，針對美方影響供應鏈與限制綠色產品貿易的做法；尚未公布結論，也沒有說何時公布。",
+   "source": "Reuters（US News轉載）",
+   "url": "https://www.usnews.com/news/top-news/articles/2026-12-27/china-completes-us-trade-barrier-probes-holds-back-findings",
    "theme": "trade",
-   "publishedAt": "2026-12-26T14:20:00Z"
+   "publishedAt": null
   },
   {
-   "title": "耶誕週美股標普漲約1.8%，費城半導體指數跌約4.4%",
-   "fact": "至12/24收盤，標普500週漲約1.8%至7,430.93點，費半週跌約4.4%至9,743.25點；同期台股加權週跌約1.03%，VIX降至14.82。美股12/25休市。",
-   "source": "Antigua News",
-   "url": "https://antigua.news/2026/12/26/sp-500-chip-stocks-us-china-truce-christmas-week-2026",
-   "theme": "demand",
-   "publishedAt": "2026-12-26T14:20:00Z"
-  },
-  {
-   "title": "美10年期公債殖利率升至5.04%，市場押注1月再升息",
-   "fact": "美國11月PCE物價年增3.8%、核心年增3.4%；10年期殖利率週升至5.04%。聯準會12/9已升息至4%～4.25%，報導稱交易員估1月再升1碼機率約85%。",
-   "source": "Antigua News",
-   "url": "https://antigua.news/2026/12/26/sp-500-chip-stocks-us-china-truce-christmas-week-2026",
-   "theme": "rates",
-   "publishedAt": "2026-12-26T14:20:00Z"
-  },
-  {
-   "title": "輝達今年跌24%，標普等權重ETF領先市值加權5.2個百分點",
-   "fact": "輝達12/24收141.83美元，年初至今跌24%，在SPY權重由5月高點8.9%降到5.34%；等權重RSP今年漲13.7%，SPY漲8.6%。",
-   "source": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/",
-   "theme": "company",
-   "publishedAt": "2026-12-26T13:18:00Z"
-  },
-  {
-   "title": "S&P全球下調輝達長期信評至AA-，展望負向",
-   "fact": "報導指S&P Global以出口規定調查期間管理監督有缺失為由，將輝達長期信評由AA調降至AA-，展望維持負向。",
-   "source": "Antigua News",
-   "url": "https://antigua.news/2026/12/26/sp-500-chip-stocks-us-china-truce-christmas-week-2026",
-   "theme": "company",
-   "publishedAt": "2026-12-26T14:20:00Z"
-  },
-  {
-   "title": "金管會收緊信貸：股票、ETF市值不得折算為月收入",
-   "fact": "銀行公會轉達銀行局要求，辦信貸等無擔保授信須回歸負債不超過月收入22倍規範，不得把股票、ETF市值折算成收入；文中未載明生效日，銀行已陸續落實。",
-   "source": "工商時報",
-   "url": "https://www.ctee.com.tw/news/20261227700024-439901",
-   "theme": "tw",
-   "publishedAt": "2026-12-26T19:00:00Z"
-  },
-  {
-   "title": "政府採購2028年起全面排除中國製無人機與零組件",
-   "fact": "工程會修訂指引，2028年1月1日起決標的政府採購不得使用中國製無人機及零件，晶片封測須在中港澳以外完成，並須提交軟硬體料表；部分被動元件有一年緩衝。",
+   "title": "台經院：11月製造業信心微升，服務業連5個月下滑",
+   "fact": "台經院11月製造業營業氣候測驗點升0.59點至99.66，服務業降1.57點至89.42、連5降，營建業降2.09點至107.02；台經院提到11月加權指數跌9.05%。",
    "source": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111",
-   "theme": "supply",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870182",
+   "theme": "tw",
    "publishedAt": null
   },
   {
-   "title": "管中閔：台積電擴大赴美，台灣晶片優勢2028年後恐難維持",
-   "fact": "台積電12/17宣布約226億美元赴德州建2奈米廠；前台大校長管中閔受訪認為台灣先進製程近乎獨霸的局面到2028、2029年恐難維持。屬個人看法。",
-   "source": "風傳媒",
-   "url": "https://www.storm.mg/article/11194735",
-   "theme": "company",
-   "publishedAt": "2026-12-26T21:59:00Z"
-  },
-  {
-   "title": "耶誕停火結束，俄軍隨即以飛彈空襲基輔",
-   "fact": "48小時耶誕停火結束後，俄軍以彈道飛彈攻擊基輔，至少11人受傷、部分地區停水；俄方拒絕延長停火，新年與東正教耶誕另有兩段停火排定。",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
-   "theme": "geo",
-   "publishedAt": "2026-12-26T06:58:00Z"
-  },
-  {
-   "title": "美軍艦現蹤古巴外海、逾12架加油機進駐佛州",
-   "fact": "路透核實美軍海上基地艦12/24出現在古巴北岸約12公里處，另有逾12架空中加油機週五、六飛抵佛州；五角大廈未說明任務，官方未證實將發動攻擊。",
-   "source": "Investing.com",
-   "url": "https://za.investing.com/news/most-popular-news/us-warship-spotted-off-cuba-refueling-tankers-deploy-to-florida-4643848",
-   "theme": "geo",
-   "publishedAt": null
-  },
-  {
-   "title": "胡塞巡弋飛彈遭攔截，碎片落利雅德致2死24傷",
-   "fact": "沙烏地民防單位表示，週六利雅德地區遭攔截的胡塞巡弋飛彈碎片造成2名女性死亡、24人受傷；胡塞組織未證實負責。",
-   "source": "The National",
-   "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/",
+   "title": "中油、台塑化國內油價連續第15週不調整",
+   "fact": "國際原油連兩週上漲，但兩大煉油廠本週汽柴油價格不變，92／95／98無鉛每公升31.2／32.7／34.7元；中油表示新台幣走強抵銷部分成本。",
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870185",
    "theme": "energy",
-   "publishedAt": "2026-12-26T16:50:00Z"
+   "publishedAt": null
+  },
+  {
+   "title": "亞洲連假期間駭客攻擊增加，多家金融與企業受害",
+   "fact": "彭博報導，中國第三方支付結算帳戶、日本郵貯銀行、新加坡NHG Health、韓國關稅廳與三星電子等傳出遭入侵或資料外洩，銀行召回人員加強防護。",
+   "source": "Taipei Times（Bloomberg）",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870183",
+   "theme": "other",
+   "publishedAt": null
+  },
+  {
+   "title": "明年總預算審議嚴重延宕（自由時報頭條）",
+   "fact": "中央社整理週日各報頭條，自由時報報導明年度中央政府總預算面臨嚴重延宕；細節與影響範圍原文未說明。",
+   "source": "Focus Taiwan（中央社）",
+   "url": "https://focustaiwan.tw/society/202612270002",
+   "theme": "tw",
+   "publishedAt": "2026-12-27T04:57:00Z"
+  },
+  {
+   "title": "政府2027年三項生醫計畫：藥品韌性、健康台灣、生技基金",
+   "fact": "經濟日報整理，國家藥品韌性計畫第二期編60億元、健康台灣計畫增100億元，另有100億元生技基金2027年啟動。",
+   "source": "經濟日報",
+   "url": "https://money.udn.com/money/story/5607/9965361",
+   "theme": "tw",
+   "publishedAt": "2026-12-27T19:18:00Z"
+  },
+  {
+   "title": "壽險業不動產投資餘額創新高",
+   "fact": "經濟日報報導壽險業不動產投資餘額創新高，南山、凱基、台灣人壽等積極布局，總額逾1,300億元，標的從辦公大樓轉向物流倉儲、科技辦公與都更。",
+   "source": "經濟日報",
+   "url": "https://money.udn.com/money/story/5607/9965361",
+   "theme": "tw",
+   "publishedAt": "2026-12-27T19:18:00Z"
+  },
+  {
+   "title": "CES 2027將於1月6～9日舉行，鴻海、聯發科等台廠參展",
+   "fact": "CES 2027主題為「智慧時代」，聚焦AI、機器人、數位健康、智慧移動與太空科技；經濟日報點名鴻海、上銀、聯發科等台廠參與。",
+   "source": "經濟日報",
+   "url": "https://money.udn.com/money/story/5607/9965361",
+   "theme": "demand",
+   "publishedAt": "2026-12-27T19:18:00Z"
   }
  ]
 }
