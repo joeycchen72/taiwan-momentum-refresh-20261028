@@ -1,88 +1,104 @@
 {
- "version": 1,
- "date": "2026-12-28",
- "generatedAt": "2026-12-27T23:30:00Z",
- "summary": "週末美股與台股都休市，沒有新的收盤價；伊朗宣稱荷莫茲海峽有4艘油輪觸雷（未經獨立證實），胡塞組織宣稱攻擊利雅德電廠；中國說已完成對美貿易壁壘調查，但結果暫不公布。",
- "items": [
-  {
-   "title": "伊朗宣稱4艘油輪在荷莫茲海峽觸雷爆炸",
-   "fact": "伊朗海軍週日表示有4艘「違規」油輪在荷莫茲海峽觸雷爆炸，說法未經獨立證實；伊朗總統同日宣布飛彈與無人機全天候生產，國防占明年預算12.9%。",
-   "source": "IANS（NationPress）",
-   "url": "https://www.nationpress.com/international/four-tankers-hit-mines-explode-in-hormuz-iran",
-   "theme": "geo",
-   "publishedAt": "2026-12-27T15:06:00Z"
-  },
-  {
-   "title": "胡塞組織宣稱攻擊沙烏地利雅德電廠與雷達站",
-   "fact": "胡塞組織12/26宣稱攻擊利雅德電廠與雷達站，利雅德有碎片造成2死24傷；伊拉克民兵也宣稱12/24對科威特發動無人機攻擊。",
-   "source": "Gulf News",
-   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422",
-   "theme": "geo",
-   "publishedAt": "2026-12-26T18:11:00Z"
-  },
-  {
-   "title": "中國完成兩項對美貿易壁壘調查，結果暫不公布",
-   "fact": "中國表示已完成3月啟動的兩項調查，針對美方影響供應鏈與限制綠色產品貿易的做法；尚未公布結論，也沒有說何時公布。",
-   "source": "Reuters（US News轉載）",
-   "url": "https://www.usnews.com/news/top-news/articles/2026-12-27/china-completes-us-trade-barrier-probes-holds-back-findings",
-   "theme": "trade",
-   "publishedAt": null
-  },
-  {
-   "title": "台經院：11月製造業信心微升，服務業連5個月下滑",
-   "fact": "台經院11月製造業營業氣候測驗點升0.59點至99.66，服務業降1.57點至89.42、連5降，營建業降2.09點至107.02；台經院提到11月加權指數跌9.05%。",
-   "source": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870182",
-   "theme": "tw",
-   "publishedAt": null
-  },
-  {
-   "title": "中油、台塑化國內油價連續第15週不調整",
-   "fact": "國際原油連兩週上漲，但兩大煉油廠本週汽柴油價格不變，92／95／98無鉛每公升31.2／32.7／34.7元；中油表示新台幣走強抵銷部分成本。",
-   "source": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870185",
-   "theme": "energy",
-   "publishedAt": null
-  },
-  {
-   "title": "亞洲連假期間駭客攻擊增加，多家金融與企業受害",
-   "fact": "彭博報導，中國第三方支付結算帳戶、日本郵貯銀行、新加坡NHG Health、韓國關稅廳與三星電子等傳出遭入侵或資料外洩，銀行召回人員加強防護。",
-   "source": "Taipei Times（Bloomberg）",
-   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003870183",
-   "theme": "other",
-   "publishedAt": null
-  },
-  {
-   "title": "明年總預算審議嚴重延宕（自由時報頭條）",
-   "fact": "中央社整理週日各報頭條，自由時報報導明年度中央政府總預算面臨嚴重延宕；細節與影響範圍原文未說明。",
-   "source": "Focus Taiwan（中央社）",
-   "url": "https://focustaiwan.tw/society/202612270002",
-   "theme": "tw",
-   "publishedAt": "2026-12-27T04:57:00Z"
-  },
-  {
-   "title": "政府2027年三項生醫計畫：藥品韌性、健康台灣、生技基金",
-   "fact": "經濟日報整理，國家藥品韌性計畫第二期編60億元、健康台灣計畫增100億元，另有100億元生技基金2027年啟動。",
-   "source": "經濟日報",
-   "url": "https://money.udn.com/money/story/5607/9965361",
-   "theme": "tw",
-   "publishedAt": "2026-12-27T19:18:00Z"
-  },
-  {
-   "title": "壽險業不動產投資餘額創新高",
-   "fact": "經濟日報報導壽險業不動產投資餘額創新高，南山、凱基、台灣人壽等積極布局，總額逾1,300億元，標的從辦公大樓轉向物流倉儲、科技辦公與都更。",
-   "source": "經濟日報",
-   "url": "https://money.udn.com/money/story/5607/9965361",
-   "theme": "tw",
-   "publishedAt": "2026-12-27T19:18:00Z"
-  },
-  {
-   "title": "CES 2027將於1月6～9日舉行，鴻海、聯發科等台廠參展",
-   "fact": "CES 2027主題為「智慧時代」，聚焦AI、機器人、數位健康、智慧移動與太空科技；經濟日報點名鴻海、上銀、聯發科等台廠參與。",
-   "source": "經濟日報",
-   "url": "https://money.udn.com/money/story/5607/9965361",
-   "theme": "demand",
-   "publishedAt": "2026-12-27T19:18:00Z"
-  }
- ]
+  "version": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T23:40:00Z",
+  "summary": "川普表態不簽但放行美國晶片出口管制法案、美軍對古巴發動空襲，美股小跌；費半反而收漲0.84%，台指期夜盤大漲644點。",
+  "items": [
+    {
+      "title": "川普不簽晶片出口管制法案，但讓它自動生效",
+      "fact": "川普週日發文表示不會簽署《2026出口管制現代化法》，但也不阻擋；法案要求晶片加裝安全機制、提高違規罰款，預計2027年1月初自動成為法律。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "theme": "export",
+      "publishedAt": null
+    },
+    {
+      "title": "美軍對古巴發動「精準打擊」，古巴否認發展攻擊性武器",
+      "fact": "美方稱28日清晨以F-35轟炸哈瓦那一處海軍造船廠，目標是無人機與飛彈計畫；古巴總統稱攻擊懦弱，表示有1人受傷。",
+      "source": "ABC News",
+      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+      "theme": "geo",
+      "publishedAt": null
+    },
+    {
+      "title": "美股四大指數小幅收低，那斯達克跌0.38%",
+      "fact": "12月28日標普500收7,418.97點跌0.16%，道瓊收50,481.92點跌0.11%，那斯達克收25,090.63點跌0.38%，羅素2000跌0.34%。",
+      "source": "Yahoo Finance（AP）",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+      "theme": "other",
+      "publishedAt": null
+    },
+    {
+      "title": "費城半導體指數收漲0.84%，台積電ADR持平",
+      "fact": "費半收9,825.07點漲0.84%；台積電ADR微跌0.02%收348.03美元，輝達微漲0.01%，博通漲1.44%，美光跌1.81%。",
+      "source": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5686383",
+      "theme": "company",
+      "publishedAt": "2026-12-28T22:42:00Z"
+    },
+    {
+      "title": "台指期夜盤大漲644點，收38,627點",
+      "fact": "台指期夜盤收盤上漲644點，收在38,627點，重新站上38,000點。",
+      "source": "知新聞",
+      "url": "https://www.knews.com.tw/news/EEE7DC1239BF75DC67C270960FE64EA2",
+      "theme": "tw",
+      "publishedAt": "2026-12-28T22:46:00Z"
+    },
+    {
+      "title": "台股28日跌169點失守38,000點，台積電平盤",
+      "fact": "加權指數收37,870.34點，跌169.68點，盤中振幅逾千點；台積電收2,120元平盤，成交值約5,283億元。",
+      "source": "Yahoo奇摩股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4%E8%B7%8C16968%E9%BB%9E-%E5%A4%B1%E5%AE%8838000%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B9%B3%E7%9B%A42120%E5%85%83-054108468.html",
+      "theme": "tw",
+      "publishedAt": null
+    },
+    {
+      "title": "五角大廈將長鑫存儲移出中國軍方企業清單，記憶體股走弱",
+      "fact": "美國國防部將中國DRAM大廠長鑫存儲（CXMT）移出1260H清單，但保留以其他理由重新列入的權利；美光、SanDisk盤前跌逾4%。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/memory-stocks-slide-pentagon-removes-144108446.html",
+      "theme": "export",
+      "publishedAt": "2026-12-28T14:41:00Z"
+    },
+    {
+      "title": "市場擔心中國報復，美國稀土股上漲",
+      "fact": "報導指交易人評估中國可能限制稀土供應作為報復，USA Rare Earth等稀土股上漲；同日特斯拉跌1.95%。",
+      "source": "The Motley Fool",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech",
+      "theme": "trade",
+      "publishedAt": "2026-12-28T21:56:00Z"
+    },
+    {
+      "title": "國際油價收低，布蘭特原油收90.15美元",
+      "fact": "2月WTI原油跌1.3%收79.89美元，布蘭特原油跌0.7%收90.15美元；報導提到美元走強，古巴空襲後漲幅回吐。",
+      "source": "Rigzone（Bloomberg）",
+      "url": "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
+      "theme": "energy",
+      "publishedAt": "2026-12-28T20:35:00Z"
+    },
+    {
+      "title": "美國11月商品貿易逆差創新高，資本財進口大增",
+      "fact": "美國11月商品貿易逆差1,627億美元創紀錄，月增8.7%；資本財進口增5.2%，報導將其與AI建設相關聯。",
+      "source": "CP24（Reuters）",
+      "url": "https://www.cp24.com/news/money/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/",
+      "theme": "trade",
+      "publishedAt": "2026-12-28T15:29:00Z"
+    },
+    {
+      "title": "聯準會12月會議紀錄預定週三公布",
+      "fact": "聯準會12月升息1碼至4%～4.25%，該次會議紀錄預定週三（台北時間12/31凌晨）公布，通膨數據也受關注。",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins",
+      "theme": "rates",
+      "publishedAt": null
+    },
+    {
+      "title": "新台幣28日小升1.2分，收33.031元",
+      "fact": "新台幣兌美元收33.031元，升值1.2分，成交金額8.94億美元；原因未說明。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612280166.aspx",
+      "theme": "fx",
+      "publishedAt": "2026-12-28T08:06:00Z"
+    }
+  ]
 }
