@@ -1,96 +1,16 @@
-{
-  "version": 1,
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-29T23:45:00Z",
-  "summary": "台股12/29大漲904點收38,774點；同晚美股科技股回落、美國10年期公債殖利率盤中一度觸及5.10%，晶片出口管制法將於1月1日生效、聯準會會議紀錄今晚（台北時間週四凌晨）公布。",
-  "items": [
-    {
-      "title": "台股大漲904點收38,774點，載板族群漲停",
-      "fact": "12/29加權指數上漲904.10點（+2.39%）收38,774.44點，站回月線；電子零組件類漲6.39%，欣興、景碩、南電收漲停，台積電漲0.94%。",
-      "source": "口袋學堂（pocket.tw）",
-      "url": "https://www.pocket.tw/school/articles/article-my8emr66/",
-      "theme": "tw",
-      "publishedAt": null
-    },
-    {
-      "title": "美股科技股回落，那斯達克跌0.6%",
-      "fact": "12/29美股收低：標普500跌0.3%、道瓊跌0.1%、那斯達克跌0.6%；Alphabet跌1.6%、輝達跌1.2%，美光盤中跌4.5%，旅遊股也走弱。",
-      "source": "AP（WPTF轉載）",
-      "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
-      "theme": "demand",
-      "publishedAt": null
-    },
-    {
-      "title": "美國10年期公債殖利率盤中一度觸及5.10%",
-      "fact": "AP報導10年期公債殖利率由5.03%升至5.06%，盤中一度達5.10%；另有報導指此為11月19日以來盤中高點，當天另有7年期公債標售。",
-      "source": "AP（WPTF轉載）／Eurasia Business News",
-      "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/",
-      "theme": "rates",
-      "publishedAt": "2026-12-29T20:48:00Z"
-    },
-    {
-      "title": "聯準會12月會議紀錄將於美東週三下午2點公布",
-      "fact": "聯準會12月8～9日會議紀錄排定美東12/30下午2點（台北時間12/31凌晨3點）公布；同週還有芝加哥PMI、中國官方PMI與美國初領失業金人數。",
-      "source": "Plus500 週前瞻",
-      "url": "https://us.plus500.com/en/newsandmarketinsights/28-december-week-ahead-us-chip-export-law-china-fed-minutes",
-      "theme": "rates",
-      "publishedAt": null
-    },
-    {
-      "title": "美國AI晶片出口管制法將於1月1日生效",
-      "fact": "國會一致通過的法案未經川普簽署即成為法律，2027年1月1日生效：出口晶片須具位置驗證技術、加重違規罰則，並禁止輝達最高階Blackwell晶片銷往中國。",
-      "source": "Particle News",
-      "url": "https://particle.news/story/us-export-controls-on-advanced-ai-chips-become-law-after-trump-declines-to-sign",
-      "theme": "export",
-      "publishedAt": null
-    },
-    {
-      "title": "中國完成兩項對美貿易壁壘調查，結果尚未公布",
-      "fact": "中國商務部12/27表示已完成供應鏈與綠色產品兩項對美貿易壁壘調查並作出結論，將「適時公布」；北京也警告將對美國AI晶片限制採取反制措施。",
-      "source": "Bloomberg（Transport Topics轉載）",
-      "url": "https://www.ttnews.com/articles/china-us-trade-investigation",
-      "theme": "trade",
-      "publishedAt": "2026-12-29T15:05:00Z"
-    },
-    {
-      "title": "美國對加拿大汽車50%關稅期限1月1日將至，尚未發布命令",
-      "fact": "川普8月設定1月1日起對加拿大汽車及零件課50%關稅，但截至報導時尚未發布行政命令；美國駐加大使表示若談判有進展可能延後。",
-      "source": "Quartz",
-      "url": "https://qz.com/trump-canada-auto-tariff-50-percent-order-122826",
-      "theme": "trade",
-      "publishedAt": null
-    },
-    {
-      "title": "美軍空襲古巴後，古巴與美國斷絕外交關係",
-      "fact": "美軍12/28以F-35空襲哈瓦那一處海軍造船廠，稱針對飛彈與無人機計畫；古巴否認並宣布斷絕剩餘外交關係、要求美國外交官離境，川普稱「還沒結束」。",
-      "source": "AP（OPB轉載）",
-      "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/",
-      "theme": "geo",
-      "publishedAt": null
-    },
-    {
-      "title": "伊朗拒絕美方直接談判提議，油價波動",
-      "fact": "伊朗外交部發言人表示，制裁與海上封鎖未解除前不會開始談判；報導指布蘭特原油週一收90.15美元，週二亞洲早盤一度升至91.21美元。",
-      "source": "Quartz",
-      "url": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926",
-      "theme": "energy",
-      "publishedAt": null
-    },
-    {
-      "title": "新台幣連4升收33.025元，成交量創今年新低",
-      "fact": "12/29新台幣兌美元收33.025元，升值0.6分、連續4個交易日走升；台北與元太外匯市場總成交12.37億美元，為今年新低。",
-      "source": "中央社",
-      "url": "https://www.cna.com.tw/news/afe/202612290274.aspx",
-      "theme": "fx",
-      "publishedAt": "2026-12-29T10:24:00Z"
-    },
-    {
-      "title": "傳台積電明年先進製程漲價5～10%，公司不評論",
-      "fact": "市場傳出台積電明年先進製程報價調漲約5%～10%，幅度依製程與訂單量而異；台積電不評論價格，表示定價是策略導向，會與客戶合作提供價值。",
-      "source": "中央社（經濟日報轉載）",
-      "url": "https://money.udn.com/money/story/5612/9967878",
-      "theme": "company",
-      "publishedAt": "2026-12-29T02:36:00Z"
-    }
-  ]
-}
+{"version":1,"date":"2026-12-31","generatedAt":"2026-12-30T23:22:03Z","summary":"聯準會會議紀錄顯示官員多數支持再升息，美股連三跌、費半跌約1.5%，台指期夜盤跌720點；台股今天封關，1月4日開紅盤。","items":[
+{"title":"美股連三跌，道瓊跌493點、標普跌0.84%","fact":"12/30道瓊收49,962.51點、標普500收7,331.44點、那斯達克收24,729.82點，各跌約0.8%～1%；輝達跌2.46%，美光、英特爾、超微、博通也走低。","source":"BigGo Finance","url":"https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291","theme":"demand","publishedAt":null},
+{"title":"費半跌約1.5%，台積電ADR連四跌，台指期夜盤跌720點","fact":"費城半導體指數12/30跌約1.5%，台積電ADR收341.38美元、跌0.4%；台指期夜盤跌720點至38,470點，跌幅約1.8%。","source":"經濟日報","url":"https://udn.com/news/story/6811/9972217","theme":"tw","publishedAt":"2026-12-31T06:52:00+08:00"},
+{"title":"聯準會12月會議紀錄：幾乎所有官員認為還要再升息","fact":"12月FOMC全票升息1碼至4%～4.25%；紀錄顯示幾乎所有與會者認為後續再升息適當，少數人不排除單次超過1碼，並認為降通膨進展停滯。","source":"Trend & Ticker（引FOMC會議紀錄）","url":"https://trendandticker.com/news/markets/capital-markets/2026-12-30/fed-minutes-december-every-participant-backed-hike-inflation-stalled","theme":"rates","publishedAt":"2026-12-30T19:00:00Z"},
+{"title":"美國10年期公債殖利率維持在5%以上","fact":"12/30下午美國10年期公債殖利率約5.058%，前一日收盤約5.064%；前一日盤中曾觸及約5.105%。","source":"StockTitan","url":"https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026","theme":"rates","publishedAt":null},
+{"title":"美國出口管制新法1月1日生效，禁對中國等出口先進AI晶片","fact":"《2026出口管制現代化法》將在1月1日成為法律（總統未簽署但放行），要求禁止對中國等國核發先進AI處理器出口許可，並提高違規罰款；H200等較低階晶片仍可銷售。","source":"CBS News","url":"https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/","theme":"export","publishedAt":"2026-12-30T16:40:00-05:00"},
+{"title":"報導：甲骨文向博通取得最高157億美元貸款購買OpenAI自研晶片","fact":"據The Information報導及甲骨文文件，甲骨文有一筆最高157億美元、固定利率5.5%的供應商貸款，用於購買OpenAI客製晶片「Jalapeño」；截至11/30尚未動用。三家公司未回應。","source":"Quartz（引The Information）","url":"https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026","theme":"company","publishedAt":null},
+{"title":"報導：部分輝達經銷商出現客戶取消訂單增加","fact":"引述路透12/29報導，一名未具名業界人士稱部分輝達經銷商客戶取消訂單增加，未提供數量或金額；輝達未回應。","source":"24/7 Wall St.（引Reuters）","url":"https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/","theme":"company","publishedAt":null},
+{"title":"Google證實耶誕期間遭駭，部分Gemini程式碼被複製","fact":"Google證實駭客耶誕期間入侵其系統並複製部分Gemini 4版本程式碼，稱未發現客戶、用戶或訓練資料遭存取，FBI已介入調查；12/29 Alphabet跌1.59%。","source":"TechFlow","url":"https://www.techflowpost.com/en-US/article/36473/us-stocks-dec-30-gemini-code-theft-yields-rise-stocks-fall-micron-down-4-ionq-up-8","theme":"company","publishedAt":null},
+{"title":"美國原油庫存大增約500萬桶，布蘭特油價跌2.6%","fact":"12/30布蘭特原油收87.03美元、跌2.62%，WTI收76.36美元、跌3.26%；報導指美國原油庫存單週增近500萬桶，為8月初以來最大增幅。","source":"The Circuitry（引Bloomberg／Rigzone）","url":"https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1","theme":"energy","publishedAt":null},
+{"title":"荷莫茲海峽附近再傳油輪遇襲，美伊談判仍僵持","fact":"12/30一艘油輪進入荷莫茲海峽時遭不明物體擊中，另一艘在沙烏地吉贊煉油廠附近遇襲；伊朗稱除非解除制裁與封鎖否則不談判。","source":"Gulf News","url":"https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225","theme":"geo","publishedAt":null},
+{"title":"美國國防部年度中國軍力報告：共軍演練武力奪台環節","fact":"五角大廈年度中國軍力報告指共軍2025年演練奪台關鍵環節及阻止美軍介入，並有兩場演習被形容為1996年以來最接近台灣的實彈演習。","source":"Unusual Whales","url":"https://unusualwhales.com/news/pentagon-report-china-rehearsing-taiwan-force-keep-us-out-2026-12-30","theme":"geo","publishedAt":null},
+{"title":"台股12/30開低走高漲301點，收復39,000點","fact":"加權指數收39,075.91點、漲0.78%，成交值4,584.1億元；台積電收2,175元、漲1.64%，資安股多檔漲停，鴻海跌1.53%。","source":"中央社（華視轉載）","url":"https://news.cts.com.tw/cna/money/202612/202612303117462.html","theme":"tw","publishedAt":null},
+{"title":"外資轉賣超164億元，新台幣終止連四升收33.05元","fact":"新台幣12/30收33.05元、貶2.5分，早盤曾見32.998元；外資賣超164.41億元，報導指美元指數走揚、進口商買匯，央行也有調節。","source":"中央社","url":"https://www.cna.com.tw/news/afe/202612300249.aspx","theme":"fx","publishedAt":null},
+{"title":"台股今天封關，1月4日開紅盤","fact":"12/31為今年最後交易日，今天買進的股票1月5日交割；1月1日元旦休市，1月4日（週一）恢復交易，期貨夜盤今晚照常。","source":"Yahoo奇摩新聞","url":"https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1%E4%BB%8A%E5%B0%81%E9%97%9C-%E4%BB%8A%E5%A4%A9%E8%B2%B7%E8%82%A1%E7%A5%A8%E8%A6%81%E7%AD%89%E5%88%B01%E6%9C%885%E6%97%A5%E4%BA%A4%E5%89%B2-211000772.html","theme":"tw","publishedAt":null}
+]}
