@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "date": "2027-01-01",
+ "generatedAt": "2026-12-31T23:22:22Z",
+ "summary": "美股2026最後一天四大指數跌近1%，伊朗空襲傳聞推升油價逾4%；美國銅關稅與AI晶片出口禁令今天同步生效；台股元旦休市，1月4日開紅盤。",
+ "items": [
+  {
+   "title": "美股2026最後交易日四大指數齊跌，連四黑",
+   "fact": "12/31標普500跌0.87%至約7,267點、道瓊跌0.88%至約49,521點、那斯達克跌0.96%至約24,493點；科技與工業類股跌幅居前，標普全年仍收正報酬。",
+   "source": "Yahoo Finance／Motley Fool",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-214941736.html",
+   "theme": "demand",
+   "publishedAt": "2026-12-31T21:49:00Z"
+  },
+  {
+   "title": "媒體報導川普考慮再度空襲伊朗，布蘭特油價大漲",
+   "fact": "紐約時報與Axios引述匿名官員稱川普正認真評估對伊朗新一輪打擊，尚未做最後決定；布蘭特原油12/31盤中漲逾4.5%、突破每桶88美元，美方與伊朗均無公開證實。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+   "theme": "energy",
+   "publishedAt": null
+  },
+  {
+   "title": "美國對精煉銅課15%關稅，今天起生效",
+   "fact": "川普12/30簽署公告，以國家安全為由對進口精煉銅及銅合金課15%從價關稅，2027年1月1日生效，2028年1月1日起提高到30%。",
+   "source": "白宮新聞稿",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "theme": "trade",
+   "publishedAt": null
+  },
+  {
+   "title": "美國《出口管制現代化法》今天生效，禁止先進AI晶片售中",
+   "fact": "法案禁止商務部核准向中國等關切國家出口先進AI處理器，H200等較低階晶片仍可申請；並要求一年內出口的資料中心晶片加裝防轉運驗證機制、罰款上限提高到每件120萬美元。川普表示不簽署，但依時程仍於1/1生效。",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+   "theme": "export",
+   "publishedAt": "2026-12-30T21:40:00Z"
+  },
+  {
+   "title": "輝達12/31再跌1.33%，晶片轉運調查陰影未散",
+   "fact": "輝達12/31收134.85美元、跌1.33%；新加坡當局先前起訴輝達AI晶片買家Megaspeed涉非法轉運，報導稱部分經銷商出現訂單取消，Megaspeed否認不法。",
+   "source": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+   "theme": "company",
+   "publishedAt": null
+  },
+  {
+   "title": "美國初領失業救濟金18.8萬人，略低於預期",
+   "fact": "美國勞工部公布當週初領失業救濟金18.8萬人、較前週增6千人，預期19萬人；續領人數163.7萬人。",
+   "source": "investingLive",
+   "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
+   "theme": "rates",
+   "publishedAt": "2026-12-31T13:30:00Z"
+  },
+  {
+   "title": "台股封關收38,835點，全年大漲34.1%",
+   "fact": "加權指數12/31收38,835.27點、跌240.64點，成交值5,356億元；全年上漲9,871.67點、漲幅34.1%，為史上最大年度點數漲幅。",
+   "source": "中央社 Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612310021",
+   "theme": "tw",
+   "publishedAt": "2026-12-31T19:36:00+08:00"
+  },
+  {
+   "title": "台積電封關收2,150元，全年漲600元、貢獻大盤4,744點",
+   "fact": "台積電12/31收2,150元，2026年累計上漲600元、漲幅約38.71%，市值增加約15.55兆元，貢獻加權指數約4,744點。",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612310219.aspx",
+   "theme": "company",
+   "publishedAt": "2026-12-31T17:00:00+08:00"
+  },
+  {
+   "title": "台積電1月14日公布第4季財報",
+   "fact": "報導指台積電將於1月14日召開法說會公布第4季財報，資本支出、先進製程產能與AI營收展望為關注焦點；一家未具名美系外資維持優於大盤評等。",
+   "source": "ETtoday",
+   "url": "https://finance.ettoday.net/news/3297589",
+   "theme": "company",
+   "publishedAt": "2026-12-31T10:17:00+08:00"
+  },
+  {
+   "title": "新台幣封關收33.088元，貶3.8分",
+   "fact": "新台幣兌美元12/31收33.088元、貶3.8分，成交量11.46億美元；原因未說明。",
+   "source": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612310198.aspx",
+   "theme": "fx",
+   "publishedAt": "2026-12-31T16:07:00+08:00"
+  },
+  {
+   "title": "金管會預告2027股市新制：千元以上股票跳動降為1元",
+   "fact": "股價1,000元以上的升降單位由5元降為1元、盤中零股撮合由5秒縮短為1秒，均自2027年7月5日實施；違約交割紀錄保存期由1年延長為5年，4月1日起實施。",
+   "source": "Yahoo奇摩股市",
+   "url": "https://tw.stock.yahoo.com/news/2027%E8%82%A1%E5%B8%82%E4%B8%89%E5%A4%A7%E8%AE%8A%E9%9D%A9%EF%BC%81%E9%9B%B6%E8%82%A1%E4%BA%A4%E6%98%93%E5%8A%A0%E9%80%9F5%E5%80%8D-%E9%81%95%E7%B4%84%E7%B4%80%E9%8C%84%E7%95%995%E5%B9%B4-092135870.html",
+   "theme": "tw",
+   "publishedAt": null
+  }
+ ]
+}
